@@ -41,3 +41,21 @@ _Avoid_: flashcard, quiz, test
 **Grade**:
 Claudio's judgement of one review answer: again, hard, good or easy. Only Claudio grades; learners don't grade themselves.
 _Avoid_: rating, score, self-assessment
+
+## Lessons
+
+**Lesson**:
+One prepared step of the path: about 8 new words, a phrase frame, drills and a short dialogue, written in Italian and reviewed by the maintainer.
+_Avoid_: path day, unit, chapter
+
+**Position**:
+The next lesson a learner will get. Each learner moves at their own pace, so a missed day never skips a lesson.
+_Avoid_: current day, level
+
+**Pace**:
+How many lessons a learner takes per session: 1 or 2.
+_Avoid_: daily new words, speed
+
+**Leniency**:
+Claudio grades on meaning: small spelling or accent slips and voice mishearings still count as right.
+_Avoid_: strictness, tolerance
