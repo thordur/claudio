@@ -31,3 +31,13 @@ _Avoid_: lemma, vocabulary item, term
 **Form**:
 One shape a word takes in a sentence, such as *sono* or *è* for *essere*; forms are shown in context but never counted separately.
 _Avoid_: inflection, conjugation (as a count)
+
+## Practice
+
+**Review**:
+Claudio asking a learner a word they met before, at the time the scheduler says it's due.
+_Avoid_: flashcard, quiz, test
+
+**Grade**:
+Claudio's judgement of one review answer: again, hard, good or easy. Only Claudio grades; learners don't grade themselves.
+_Avoid_: rating, score, self-assessment
