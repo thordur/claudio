@@ -1,0 +1,38 @@
+name: Build word list
+# Run by hand (Actions → Build word list → Run workflow). Downloads the sources,
+# builds content/*.json and opens a pull request with the result.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Download sources
+        run: |
+          mkdir -p data
+          curl -fsSL -o data/kaikki-italian.jsonl https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl
+          curl -fsSL -o data/it_50k.txt https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/it/it_50k.txt
+      - run: npx tsx scripts/build-wordlist.ts
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="content/wordlist-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add content/
+          git commit -m "content: build word list, advanced words and sayings"
+          git push -u origin "$branch"
+          gh pr create --title "Word list: top 10,000 words, advanced words, sayings" \
+            --body "Built by the Build word list workflow from kaikki.org (Wiktionary, CC BY-SA) and FrequencyWords it_50k (CC BY-SA 4.0)." \
+            || echo "Branch $branch pushed. Open the pull request by hand (Actions may not be allowed to create PRs)."
