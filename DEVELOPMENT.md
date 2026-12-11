@@ -4,7 +4,7 @@ Claudio is a remote MCP server (Next.js on Vercel + Supabase). There is no UI: y
 
 ## Run it locally
 
-1. Open the repo in the dev container (VS Code: "Reopen in Container", or GitHub Codespaces). It has Node 20, Docker and the Supabase CLI.
+1. Open the repo in the dev container (VS Code: "Reopen in Container", or GitHub Codespaces). It has Node 22, Docker and the Supabase CLI.
 2. Start a local database: `supabase start`. Copy the printed API URL and `service_role` key into `.env` (see `.env.example`).
 3. Apply the schema and load content: `supabase db reset`, then `npx tsx scripts/seed.ts`.
 4. Add yourself as a learner: `npx tsx scripts/learner.ts add <name>`. It prints your private link.

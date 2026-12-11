@@ -12,7 +12,7 @@
     "prepare": "git config core.hooksPath .githooks || true"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
