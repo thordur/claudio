@@ -21,3 +21,13 @@ _Avoid_: token, password, login
 **Day**:
 One UTC calendar date. Everything shared or counted per day (word of the day, spin, streak, points) uses it.
 _Avoid_: local day, session day
+
+## Words
+
+**Word**:
+One dictionary form (lemma) counted toward the 2,000, such as *essere*; all its shapes count as that one word.
+_Avoid_: lemma, vocabulary item, term
+
+**Form**:
+One shape a word takes in a sentence, such as *sono* or *è* for *essere*; forms are shown in context but never counted separately.
+_Avoid_: inflection, conjugation (as a count)
