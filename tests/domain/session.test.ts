@@ -77,6 +77,19 @@ describe("session", () => {
     expect(await store.pointsTotal("u1")).toBe(11);
   });
 
+  it("a second session after finishing the same day still advances, without extra streak or points", async () => {
+    const store = makeStore();
+    const now = day("2026-12-12");
+    await startToday(store, anna, now);
+    await finishSession(store, anna, now);
+    const again = await startToday(store, anna, now);
+    expect(again.lessons.map((l) => l.number)).toEqual([2]);
+    const p = await finishSession(store, anna, now);
+    expect(p.position).toBe(3);
+    expect(p.streak).toBe(1);
+    expect(await store.pointsTotal("u1")).toBe(11);
+  });
+
   it("consecutive days build a streak; a gap resets it", async () => {
     const store = makeStore([lesson(1), lesson(2), lesson(3), lesson(4)]);
     for (const d of ["2026-12-12", "2026-12-13"]) {

@@ -84,14 +84,16 @@ export async function startToday(store: Store, user: User, now: Date): Promise<T
   };
 }
 
-/** Advances the path and the streak once per UTC day, and awards session + streak points. */
+/**
+ * Advances the path past the lessons handed out by start_today (once: they are cleared here).
+ * The streak and the session points count once per UTC day.
+ */
 export async function finishSession(store: Store, user: User, now: Date): Promise<Progress> {
   const today = utcDate(now);
   const p = await store.getProgress(user.id);
-  if (p.lastSessionDate === today) return p;
-
+  const firstToday = p.lastSessionDate !== today;
   const yesterday = utcDate(new Date(now.getTime() - DAY_MS));
-  const streak = p.lastSessionDate === yesterday ? p.streak + 1 : 1;
+  const streak = !firstToday ? p.streak : p.lastSessionDate === yesterday ? p.streak + 1 : 1;
   const next: Progress = {
     ...p,
     position: p.position + p.lastLessons.length,
@@ -101,7 +103,9 @@ export async function finishSession(store: Store, user: User, now: Date): Promis
     lastLessons: [],
   };
   await store.saveProgress(next);
-  await store.awardPoints(user.id, today, "session", POINTS.session);
-  await store.awardPoints(user.id, today, "streak", Math.min(streak, POINTS.streakCap));
+  if (firstToday) {
+    await store.awardPoints(user.id, today, "session", POINTS.session);
+    await store.awardPoints(user.id, today, "streak", Math.min(streak, POINTS.streakCap));
+  }
   return next;
 }
