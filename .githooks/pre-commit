@@ -1,0 +1,8 @@
+#!/bin/sh
+# Refuse to commit anything that looks like an Anthropic API key.
+# The pattern is split so this file does not match itself.
+PATTERN="sk-""ant-"
+if git diff --cached -U0 | grep -E '^\+' | grep -q "$PATTERN"; then
+  echo "pre-commit: staged changes contain an Anthropic API key prefix. Commit refused." >&2
+  exit 1
+fi
