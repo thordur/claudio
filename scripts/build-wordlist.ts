@@ -12,6 +12,8 @@ import type { Saying, Word } from "../src/domain/types";
 interface KaikkiSense {
   glosses?: string[];
   form_of?: { word: string }[];
+  alt_of?: { word: string }[];
+  tags?: string[];
   examples?: { text?: string }[];
   topics?: string[];
   categories?: (string | { name?: string })[];
@@ -32,6 +34,15 @@ interface LemmaInfo {
   example?: string;
   topics: string[];
 }
+
+// Parts of speech that are never a word to learn.
+const SKIP_POS = new Set(["name", "character", "letter", "symbol", "abbrev", "prefix", "suffix", "contraction", "punct"]);
+// A form that is also a dictionary word of one of these kinds stays itself (lavoro, conto, spesa).
+const CONTENT_POS = new Set(["noun", "adj", "adv"]);
+
+const isRealSense = (s: KaikkiSense) =>
+  !s.form_of && !s.alt_of && !(s.tags ?? []).some((t) => t === "misspelling" || t === "abbreviation") &&
+  !!s.glosses && s.glosses.length > 0;
 
 const ADVANCED_TOPICS = ["household", "transport", "food", "medicine", "shops", "clothing", "weather"];
 
@@ -59,8 +70,8 @@ async function index(kaikki: AsyncIterable<string>) {
       const target = s.form_of?.[0]?.word;
       if (target && !formToLemma.has(key)) formToLemma.set(key, target);
     }
-    if (e.pos === "name" || lemmas.has(e.word)) continue;
-    const real = (e.senses ?? []).find((s) => !s.form_of && s.glosses && s.glosses.length > 0);
+    if (SKIP_POS.has(e.pos) || lemmas.has(e.word)) continue;
+    const real = (e.senses ?? []).find(isRealSense);
     if (!real) continue;
     const topics = [
       ...(e.topics ?? []), ...(e.categories ?? []).map(catName),
@@ -75,6 +86,8 @@ async function index(kaikki: AsyncIterable<string>) {
 const formOfLine = (line: string) => line.trim().split(/\s+/)[0]?.toLowerCase() ?? "";
 
 function resolve(form: string, idx: Awaited<ReturnType<typeof index>>): string | null {
+  const self = idx.lemmas.get(form);
+  if (self && CONTENT_POS.has(self.pos)) return form;
   const viaForm = idx.formToLemma.get(form);
   if (viaForm && idx.lemmas.has(viaForm)) return viaForm;
   if (idx.lemmas.has(form)) return form;

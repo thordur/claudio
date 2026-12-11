@@ -28,6 +28,20 @@ const KAIKKI = [
   e({ word: "gatto", pos: "noun", senses: [sense("cat")] }),
 ];
 
+// Real-data traps: nouns that are also verb forms, letters, abbreviations, misspellings.
+const TRAPS = [
+  e({ word: "lavorare", pos: "verb", senses: [sense("to work")] }),
+  e({ word: "lavoro", pos: "verb", senses: [formOf("lavorare")] }),
+  e({ word: "lavoro", pos: "noun", senses: [sense("work, job")] }),
+  e({ word: "l", pos: "character", senses: [sense("The letter L")] }),
+  e({ word: "kg", pos: "abbrev", senses: [sense("kilogram")] }),
+  e({ word: "perchè", pos: "conj", senses: [{ glosses: ["Misspelling of perché."], alt_of: [{ word: "perché" }], tags: ["misspelling"] }] }),
+  e({ word: "perché", pos: "conj", senses: [sense("why; because")] }),
+];
+async function* trapLines() {
+  for (const l of TRAPS) yield l;
+}
+
 // rank = line number
 const FREQ = [
   "sono 900", "non 800", "è 700", "che 600", "roma 550", "ha 500", "boh 450", "caffè 400", "casa 390", "bello 380",
@@ -58,6 +72,18 @@ describe("buildWordList", () => {
   it("ranks are consecutive and the limit is respected", async () => {
     const words = await buildWordList(lines(), FREQ, 5);
     expect(words.map((w) => w.rank)).toEqual([1, 2, 3, 4, 5]);
+  });
+});
+
+describe("buildWordList on real-data traps", () => {
+  it("keeps a noun that is also a verb form, and still reaches the verb through its infinitive", async () => {
+    const lemmas = (await buildWordList(trapLines(), ["lavoro 9", "lavorare 8"])).map((w) => w.lemma);
+    expect(lemmas).toEqual(["lavoro", "lavorare"]);
+  });
+
+  it("skips letters, abbreviations and misspellings", async () => {
+    const lemmas = (await buildWordList(trapLines(), ["l 9", "kg 8", "perchè 7", "perché 6"])).map((w) => w.lemma);
+    expect(lemmas).toEqual(["perché"]);
   });
 });
 
