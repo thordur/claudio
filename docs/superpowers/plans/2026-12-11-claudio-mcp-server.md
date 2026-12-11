@@ -2,7 +2,7 @@
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
-**Goal:** A remote MCP server, "Claudio", that Thordur, Jonni and Högni each add to their own Claude as a custom connector. It runs a daily Italian session (new words, frame drills, dialogue, spaced-repetition review), a shared daily challenge wheel, and a scoreboard, all through chat or voice.
+**Goal:** A remote MCP server, "Claudio", that each learner in a small group adds to their own Claude as a custom connector. It runs a daily Italian session (new words, frame drills, dialogue, spaced-repetition review), a shared daily challenge wheel, and a scoreboard, all through chat or voice.
 
 **Architecture:** A Next.js app on Vercel exposes one MCP endpoint per user at `/u/{token}/mcp` via `mcp-handler`. Pure domain logic (scheduler, session, wheel, scoreboard) sits behind a `Store` interface with an in-memory implementation for tests and a Supabase implementation for production. Content (the 2,000 words and the prepared path) is built offline by scripts, reviewed by Thordur, and then seeded into Supabase.
 
@@ -12,14 +12,14 @@
 
 ## Global Constraints
 
-- Users: Thordur, Jonni, Högni. It must still work for any small invited group (users are rows, never hard-coded).
+- Users: a small invited group of learners. It must work for any group size (users are rows, never hard-coded).
 - No UI and no graphics. Everything is MCP tools plus server `instructions`.
 - Interface language is English. All Italian content is written in Italian first, never translated into Italian.
 - Nothing licensed: kaikki.org (Wiktionary, CC BY-SA), the FrequencyWords list (OpenSubtitles, CC BY-SA 4.0), and Claude-written content only.
 - Goal is 2,000 words. Default pace is 8 new words a day, adjustable per user (1–30). Users may continue past 2,000.
 - Reviews use FSRS (`ts-fsrs`) with default parameters. Never invent a scheduler.
 - At most 20 reviews per session. A missed day never produces a backlog wall.
-- The "day" for shared things (wheel spin, streaks) is the **UTC date** (Iceland is UTC, so Italy's day starts an hour earlier; accepted).
+- The "day" for shared things (wheel spin, streaks) is the **UTC date** (simple and shared; time-zone offsets accepted).
 - Wheel wedges in v1: `price_check`, `speed_swap`, `listen_and_pick`, `saying`, `real_world_mission`, `spotted_in_the_wild`, `language_bridge`.
 - Scoreboard metrics: current streak (days in a row), words learned (cards with ≥1 successful review), wheel challenges won.
 
@@ -79,7 +79,7 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 ### Task 1: Project scaffold, types, Store interface, in-memory Store
 
 **Files:**
-- Create: `package.json`, `tsconfig.json`, `vitest.config.ts`, `next.config.ts`, `.env.example` (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ANTHROPIC_API_KEY`)
+- Create: `package.json`, `tsconfig.json`, `vitest.config.ts`, `next.config.ts`, `.env.example` (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ANTHROPIC_API_KEY`, `BRIDGE_LANGUAGES`)
 - Create: `src/domain/types.ts` (above), `src/store/store.ts`, `src/store/memory.ts`
 - Test: `tests/store/memory.test.ts`
 
@@ -100,7 +100,7 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 
 - [ ] **Step 1:** Scaffold Next.js + TS + Vitest. Install the stack's packages at the versions above.
 - [ ] **Step 2: Write failing tests** `tests/store/memory.test.ts`:
-  - `userByToken("t-thordur")` returns Thordur; `userByToken("nope")` returns `null`.
+  - `userByToken("t-anna")` returns Anna; `userByToken("nope")` returns `null`.
   - `getProgress("u1")` on a fresh store equals `{userId:"u1", currentDay:1, streak:0, lastSessionDate:null, startedDate:null}`.
   - `saveSpin` twice for `"2026-12-12"` with different wedges: `getSpin` returns the first.
   - `recordChallenge` twice for the same date and user (`true` then `false`): `challengesWon` is 0.
@@ -170,7 +170,7 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
     - `saying`: `randomSaying(date)`.
     - `real_world_mission`: `{ mission }` from the latest path day with a mission.
     - `spotted_in_the_wild`: the `Spotted` row.
-    - `language_bridge`: `{ knownLemma, newLemma, bridgeLanguages: ["English","Icelandic","German","Danish"] }`. `knownLemma` is a random learned word of the user; `newLemma` is the next unseen word above their highest rank. Claude writes the bizarre sentence live, Italian first.
+    - `language_bridge`: `{ knownLemma, newLemma, bridgeLanguages: string[] }` (from env `BRIDGE_LANGUAGES`, comma-separated, default `"English"`). `knownLemma` is a random learned word of the user; `newLemma` is the next unseen word above their highest rank. Claude writes the bizarre sentence live, Italian first.
   - Because payloads that depend on the user are computed per user, store only `{date, wedge}` as shared, and compute the payload at read time.
   - `scoreboard(store: Store): Promise<{ name: string; streak: number; wordsLearned: number; challengesWon: number }[]>`, sorted by `wordsLearned` descending.
 
@@ -205,10 +205,10 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 | `get_scoreboard` | none | scoreboard |
 
 - `route.ts`: `POST`/`GET`/`DELETE` handlers look up `params.token` through `store.userByToken`. Unknown token gives `new Response("Unauthorized", {status: 401})`. Otherwise build `createMcpHandler(s => registerClaudioTools(s, ctx), { serverInfo: { name: "claudio", version: "1.0.0" }, instructions: CLAUDIO_INSTRUCTIONS })` and return `handler(req)`.
-- `CLAUDIO_INSTRUCTIONS` must say: you are Claudio, a warm Italian tutor who speaks English. When the user wants to practise, call `start_today`. Introduce the new words in context, run the frame drills, read the dialogue (slowly first in voice mode), act out the dialogue with the user playing themselves, and then quiz each review (rating via `record_review`, choosing again/hard/good/easy from how the user did). Call `finish_session`, then offer `spin_wheel`. Explain meaning and *why* Italians say it that way; never just translate. Any Italian you write is composed in Italian, never translated into Italian. For `language_bridge`, write one short, bizarre Italian sentence using `knownLemma` + `newLemma`, then show the same sentence in English, Icelandic, German and Danish, and let the user guess the new word before revealing it. Keep sessions 5–10 minutes. Be encouraging after missed days, and never mention backlogs.
+- `CLAUDIO_INSTRUCTIONS` must say: you are Claudio, a warm Italian tutor who speaks English. When the user wants to practise, call `start_today`. Introduce the new words in context, run the frame drills, read the dialogue (slowly first in voice mode), act out the dialogue with the user playing themselves, and then quiz each review (rating via `record_review`, choosing again/hard/good/easy from how the user did). Call `finish_session`, then offer `spin_wheel`. Explain meaning and *why* Italians say it that way; never just translate. Any Italian you write is composed in Italian, never translated into Italian. For `language_bridge`, write one short, bizarre Italian sentence using `knownLemma` + `newLemma`, then show the same sentence in each of `bridgeLanguages`, and let the user guess the new word before revealing it. Keep sessions 5–10 minutes. Be encouraging after missed days, and never mention backlogs.
 
 - [ ] **Step 1: Write failing tests** (call the route handler with `new Request(...)` using a `MemoryStore`, via the MCP JSON-RPC `tools/call`):
-  - **Auth (Review Focus 2):** an unknown token gives status 401. Thordur's token cannot affect Jonni's cards (after Thordur's `record_review`, Jonni's `getCards` is unchanged).
+  - **Auth (Review Focus 2):** an unknown token gives status 401. Anna's token cannot affect Marco's cards (after Anna's `record_review`, Marco's `getCards` is unchanged).
   - **Bad rank (Review Focus 5):** `record_review {rank: 99999}` returns `isError: true` with the text "No card for that word".
   - `start_today` → `record_review` → `finish_session` round trip gives `streak: 1`.
   - `tools/list` returns exactly the 9 tools above.
@@ -246,22 +246,22 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 
 - [ ] Steps: write test → run it (FAIL) → implement → run (PASS) → run the real script → check that `content/words.json` has 2,000 entries, and spot-check that ranks 1–20 look like ("essere", "avere", "non", "che", …) → commit `feat: build 2,000-word list from kaikki + frequency list` (include `content/*.json`, plus attribution for both sources in `README.md`).
 
-### Task 8: Generate the prepared path (Thordur reviews it)
+### Task 8: Generate the prepared path (the maintainer reviews it)
 
 **Files:** Create `scripts/generate-path.ts`, output `content/path.json`; `scripts/seed.ts`. Test: `tests/scripts/path.test.ts` (validates the JSON with a zod schema for `PathDay[]`)
 
 - Scope for launch: **days 1–60**. That covers the survival kit (days 1–7), frames (8–14), then café (15–30), grocery (31–45) and pharmacy (46–60), with numbers, days and months woven in through prices and opening hours. Each day uses the next 8 frequency words, swapping in place-specific words only where the place requires them. Place vocabulary beyond the list is added to `words.json` with ranks starting at 10001.
 - The generator calls the Claude API (check the `claude-api` skill for the current model id and SDK usage when executing). One call per day, with the prompt rule: *"Write in Italian directly. Do not translate from English."* The output must match the `PathDay` zod schema, and the call is retried once on a schema failure.
 - `scripts/seed.ts` upserts words, sayings and path days into Supabase. It's idempotent.
-- **Human gate:** after generating, export `content/path-review.md` (one readable section per day). **Thordur reads it and flags fixes before seeding.**
+- **Human gate:** after generating, export `content/path-review.md` (one readable section per day). **The maintainer reads it and flags fixes before seeding.**
 
-- [ ] Steps: write the schema test → FAIL → implement the generator and seed → PASS → generate days 1–60 → write `path-review.md` → commit `feat: prepared path days 1–60 (pending Thordur's review)` → **stop and ask Thordur to review**.
+- [ ] Steps: write the schema test → FAIL → implement the generator and seed → PASS → generate days 1–60 → write `path-review.md` → commit `feat: prepared path days 1–60 (pending Thordur's review)` → **stop and ask the maintainer to review**.
 
 ### Task 9: Deploy and connect
 
 - [ ] Create the Supabase project and apply the migration (Supabase connector or CLI). Run `scripts/seed.ts`.
 - [ ] Deploy to Vercel with env vars `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY`.
-- [ ] Run `scripts/add-user.ts Thordur`, then `Jonni`, then `Högni`. Each prints `https://<app>.vercel.app/u/<32-byte random hex>/mcp`.
-- [ ] Smoke test: `npx @modelcontextprotocol/inspector` against Thordur's URL calls `start_today` and `spin_wheel` successfully. A wrong token returns 401.
-- [ ] Thordur adds the URL in Claude → Settings → Connectors → Add custom connector (on the web), then on the phone says *"Ciao Claudio, let's do today's Italian"* in voice mode.
-- [ ] Send Jonni and Högni their own URLs privately (each URL is a password).
+- [ ] Run `scripts/add-user.ts <name>` for each learner. Each prints `https://<app>.vercel.app/u/<32-byte random hex>/mcp`.
+- [ ] Smoke test: `npx @modelcontextprotocol/inspector` against one learner's URL calls `start_today` and `spin_wheel` successfully. A wrong token returns 401.
+- [ ] Each learner adds their URL in Claude → Settings → Connectors → Add custom connector (on the web), then on the phone says *"Ciao Claudio, let's do today's Italian"* in voice mode.
+- [ ] Send each learner their own URL privately (each URL is a password).

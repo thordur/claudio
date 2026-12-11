@@ -4,8 +4,8 @@
 
 ## ✅ Done
 - Idea-stage design approved ([design](superpowers/specs/2026-12-11-italian-app-design.md))
-- Platform chosen: Claude for all three, with one shared "Claudio" connector
-- Build plan written ([plan](superpowers/plans/2026-12-11-claudio-mcp-server.md)), and Thordur is reviewing it
+- Platform chosen: Claude for every learner, with one shared "Claudio" connector
+- Build plan written ([plan](superpowers/plans/2026-12-11-claudio-mcp-server.md)), and it is under review
 
 ## 1. Version one: Claudio goes live
 - [ ] The core: review scheduling (FSRS, at most 20 reviews a session), the daily session, and streaks
@@ -14,8 +14,8 @@
 - [ ] The database (Supabase)
 - [ ] The 2,000-word list (kaikki.org + frequency list)
 - [ ] The first 60 days of lessons: survival kit, phrase frames, café, grocery store, pharmacy
-- [ ] **Thordur reviews the 60 days** before they go live
-- [ ] Deploy (Vercel + Supabase), and Thordur, Jonni and Högni connect
+- [ ] **The maintainer reviews the 60 days** before they go live
+- [ ] Deploy (Vercel + Supabase), and the learners connect
 
 **Milestone:** getting by out loud at a café, a grocery store and a pharmacy.
 
@@ -29,7 +29,7 @@
 - Fresh daily AI extras on top of the prepared path
 - Pronunciation scoring
 - ChatGPT support through the same connector, if their plans allow it
-- Going past 2,000 words (Jonni)
+- Going past 2,000 words
 
 ## Not planned
 Screens or graphics · licensed content · grammar courses · tests
