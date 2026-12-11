@@ -2,6 +2,7 @@ import { describe, it } from "vitest";
 import { createClient } from "@supabase/supabase-js";
 import { SupabaseStore } from "@/src/store/supabase";
 import { contractSeed, runStoreContract } from "./contract";
+import { isLocalUrl } from "./local-only";
 
 const url = process.env.SUPABASE_URL;
 const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
@@ -13,9 +14,10 @@ const TABLES: [string, string][] = [
   ["words", "rank"], ["users", "id"],
 ];
 
-if (!url || !key) {
+if (!url || !key || !isLocalUrl(url)) {
+  // These tests delete every row, so they never run against a hosted project.
   describe("supabase store contract", () => {
-    it.skip("needs SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (run `supabase start`)", () => {});
+    it.skip("needs a local SUPABASE_URL (127.0.0.1 or localhost) and SUPABASE_SERVICE_ROLE_KEY (run `supabase start`)", () => {});
   });
 } else {
   const db = createClient(url, key, { auth: { persistSession: false } });
