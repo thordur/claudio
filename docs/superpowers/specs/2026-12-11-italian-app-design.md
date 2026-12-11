@@ -1,12 +1,12 @@
 # Italian app: idea-stage design
 
-*11 December 2026 · Status: approved by Thordur, 11 Dec 2026 · Tech decided the same day (see the last section)*
+*11 December 2026 · Status: approved 11 Dec 2026 · Tech decided the same day (see the last section)*
 
 ## What it is and why
 
-A small, personal Italian app made by Thordur, for Thordur, Jonni and Högni. It is not a product and won't compete with other apps. All three are Icelandic and start from near zero ("buongiorno", "un caffè, per favore"). Jonni lives in Italy.
+A small, personal Italian app for a few friends. It is not a product and won't compete with other apps. All the learners start from near zero ("buongiorno", "un caffè, per favore").
 
-**The goal: the 2,000 most common words.** This is a realistic target, not mastery. A common rule of thumb is that about 2,000 words cover most of everyday conversation. Anyone who wants more (Jonni, who lives there) can keep going past 2,000 at their own pace.
+**The goal: the 2,000 most common words.** This is a realistic target, not mastery. A common rule of thumb is that about 2,000 words cover most of everyday conversation. Anyone who wants more can keep going past 2,000 at their own pace.
 
 **First milestone on the way:** being able to get by out loud at a café, a grocery store and a pharmacy, including numbers, prices, days and months.
 
@@ -18,7 +18,7 @@ A small, personal Italian app made by Thordur, for Thordur, Jonni and Högni. It
 
 | Hurdle | What the app does |
 |---|---|
-| Forgetting to practise; words fade without consistency (Thordur) | A daily reminder at a chosen time. Short sessions of 5–10 minutes, where even 3 minutes counts. Spaced repetition decides what to review. A missed day never turns into a backlog wall: only the most important reviews show, and the rest are spread out. |
+| Forgetting to practise; words fade without consistency (raised by the maintainer) | A daily reminder at a chosen time. Short sessions of 5–10 minutes, where even 3 minutes counts. Spaced repetition decides what to review. A missed day never turns into a backlog wall: only the most important reviews show, and the rest are spread out. |
 | Fast native speech | Claudio speaks slowly first, then at normal speed when asked. |
 | Words don't stick on their own | New words always appear inside the day's dialogue, never only as flashcards. |
 
@@ -43,8 +43,8 @@ A small, personal Italian app made by Thordur, for Thordur, Jonni and Högni. It
 - *Listen and pick*: hear a short café exchange and pick what was asked for
 - *Saying of the week*: an Italian saying from Wiktionary, with the AI explaining why it's said that way
 - *Spotted in the wild*: one of you finds a real Italian headline or fun short passage that uses words from your 2,000 and pastes it in, with a link to where it came from. The app highlights the words you know. The others guess what it means, with AI hints step by step. Keep it short, a headline or a sentence or two, the same as sharing it in a group chat between friends. This brings in real, untranslated Italian without the app collecting anything itself.
-- *Language bridge*: a random, bizarre phrase, written in Italian, built around a word you already know (*sono*) plus one or two you don't (*angolo*). Underneath it is the same phrase in English, Icelandic, German and Danish. You work out the new word from the patterns and look-alikes, and the odder the sentence, the better it sticks. For example: *Sono da solo nell'angolo* · I am alone in the corner · Ég er einn úti í horni · Ich bin allein in der Ecke. Or: *Sono il diavolo nel mezzo* · I am the devil in the middle · Ich bin der Teufel in der Mitte. A new word you've worked out can be added to your reviews with one tap. The Italian is always the original, and the other languages are only bridges.
-- *Real-world mission*: do it for real (Jonni, at the café) or save it for the next trip
+- *Language bridge*: a random, bizarre phrase, written in Italian, built around a word you already know (*sono*) plus one or two you don't (*angolo*). Underneath it is the same phrase in the other languages the learners know (a configurable list, for example English and German). You work out the new word from the patterns and look-alikes, and the odder the sentence, the better it sticks. For example: *Sono da solo nell'angolo* · I am alone in the corner · Ich bin allein in der Ecke. Or: *Sono il diavolo nel mezzo* · I am the devil in the middle · Ich bin der Teufel in der Mitte. A new word you've worked out can be added to your reviews with one tap. The Italian is always the original, and the other languages are only bridges.
+- *Real-world mission*: do it for real (at a café) or save it for the next trip
 
 Everyone gets the same spin result each day, so results can be compared. New wedges can be added over time.
 
@@ -61,21 +61,21 @@ Everyone gets the same spin result each day, so results can be compared. New wed
 
 ## Approaches considered (how daily content gets made)
 
-1. **Prepared path (chosen).** The whole path is written in Italian and voiced in advance, and Thordur checks it once. Everyone follows the same days, and only reviews are personal. It's simple, the Italian is checked before anyone learns it, and everyone shares the same dialogue to talk about. The downside is that new material has to be written when the path runs out.
+1. **Prepared path (chosen).** The whole path is written in Italian and voiced in advance, and the maintainer checks it once. Everyone follows the same days, and only reviews are personal. It's simple, the Italian is checked before anyone learns it, and everyone shares the same dialogue to talk about. The downside is that new material has to be written when the path runs out.
 2. **Made fresh daily by AI per person.** This never runs out, but the Italian goes unchecked, which is risky for beginners, and people no longer share the same day.
 3. **Prepared path plus a daily AI extra** (for example a café role-play). Kept for later.
 
-*Chosen by Claude as the fit for "concise, realistic, made by me". Thordur can overrule this.*
+*Chosen as the fit for "concise and realistic". The maintainer can overrule this.*
 
 ## Sources (all free)
 
 - **Words and meanings:** kaikki.org Wiktionary extracts, ordered by an open Italian frequency list (for example Wiktionary's)
 - **Audio:** Claude's own voice mode. No audio files are needed.
-- **Dialogues and drills:** written by AI directly in Italian, then checked by Thordur. Native sentences from Tatoeba can be mixed in.
+- **Dialogues and drills:** written by AI directly in Italian, then checked by the maintainer. Native sentences from Tatoeba can be mixed in.
 
 ## Not in version one
 
-Detailed pronunciation scoring · AI role-play · headlines · photos · songs · grammar lessons · tests · chat between users · an Icelandic interface.
+Detailed pronunciation scoring · AI role-play · headlines · photos · songs · grammar lessons · tests · chat between users · a non-English interface.
 
 ## Later ideas (parked)
 
@@ -83,15 +83,15 @@ More wheel wedges: a headline the app picks itself (needs licensing) · photo of
 
 ## How it's built (decided 11 Dec 2026)
 
-- **No app and no graphics.** Each person talks to **Claude**, typing or speaking, on phone or computer. Thordur chose Claude for all three.
+- **No app and no graphics.** Each person talks to **Claude**, typing or speaking, on phone or computer. Claude was chosen for everyone.
 - **"Claudio"** is the teacher's persona: a friendly Italian tutor who speaks English and explains nuance.
 - **One shared connector** (a remote MCP server), which each person adds to their own Claude once. It works on the Free plan (one custom connector) and in voice mode. It holds:
   - the 2,000-word list (kaikki Wiktionary data plus a frequency list) and the prepared path (layers, frames, places, dialogues)
   - each person's review schedule, using FSRS, the open, research-backed method that Anki uses
   - today's session, the daily wheel spin (the same for everyone), Spotted-in-the-wild posts, and the scoreboard
   - Claudio's session instructions, so every Claude teaches the same way
-- **Hosting:** the server on Vercel, the data in Supabase. Thordur has both, and the free tiers cover three people.
-- **The prepared path** is written in Italian by Claude ahead of time, and Thordur checks it.
+- **Hosting:** the server on Vercel, the data in Supabase. The free tiers cover a small group.
+- **The prepared path** is written in Italian by Claude ahead of time, and the maintainer checks it.
 - **Reminders** are outside the app: a daily phone reminder.
 - **Later:** ChatGPT could use the same server if their plans support custom MCP with write tools.
 

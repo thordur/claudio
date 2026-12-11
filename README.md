@@ -2,7 +2,7 @@
 
 **Claudio** is a personal Italian teacher that lives inside Claude. It isn't an app, and it has no screens: you talk to Claude, by typing or by voice, and Claudio runs your daily lesson.
 
-It's made by Thordur for Thordur, Jonni and Högni: three Icelandic beginners working toward **the 2,000 most common Italian words**. The first milestone is getting by at the café, the grocery store and the pharmacy.
+It's a small personal project for a few friends who are beginners, working toward **the 2,000 most common Italian words**. The first milestone is getting by at the café, the grocery store and the pharmacy.
 
 **How it works**
 - Each person adds their own private Claudio link to Claude once, as a custom connector.
