@@ -14,17 +14,18 @@
 - [ ] The challenge wheel (including *Assurdo!*), points and scoreboard
 - [ ] Claudio's tools and persona, with a private link per person
 - [ ] The database (Supabase)
-- [ ] The 2,000-word list (kaikki.org + frequency list)
-- [ ] The first 60 days of lessons: survival kit, phrase frames, café, grocery store, pharmacy
-- [ ] **The maintainer reviews the 60 days** before they go live
+- [ ] The word list: top 10,000 (kaikki.org + frequency list)
+- [ ] Lesson writer + checker, and a weekly top-up that keeps ~30 lessons ready (survival kit, phrase frames, café, grocery store, pharmacy, then everyday topics)
+- [ ] Dev container, development guide, and tests on every PR
+- [ ] Learner admin: add, replace link, remove
 - [ ] Deploy (Vercel + Supabase), and the learners connect
 
 **Milestone:** getting by out loud at a café, a grocery store and a pharmacy.
 
 ## 2. Keep it going
-- [ ] Write and review more days, beyond day 60, toward 2,000 words (about 8 words a day, roughly 8–9 months)
 - [ ] Tune the pace, the wheel and the point values from real use
 - [ ] A daily reminder routine
+- [ ] Real sign-in (Supabase Auth) instead of private links
 
 ## 3. Later ideas (not committed)
 - More wheel wedges: photo of the day, gestures, song lines, AI role-play before a real-world mission
