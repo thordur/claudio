@@ -15,6 +15,7 @@
 - Users: a small invited group of learners. It must work for any group size (users are rows, never hard-coded).
 - No UI, no graphics, nothing to tap. Only speaking and writing: everything is MCP tools plus server `instructions`.
 - In *Assurdo!* the learner may answer in any language, but Claudio always answers in Italian.
+- Adaptive immersion levels by words learned: 1 = <150, 2 = 150–499, 3 = 500–1199, 4 = ≥1200. English explanations are always available on request.
 - Interface language is English. All Italian content is written in Italian first, never translated into Italian.
 - Nothing licensed: kaikki.org (Wiktionary, CC BY-SA), the FrequencyWords list (OpenSubtitles, CC BY-SA 4.0), and Claude-written content only.
 - Goal is 2,000 words. Default pace is 8 new words a day, adjustable per user (1–30). Users may continue past 2,000.
@@ -146,8 +147,9 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 - Produces:
   - `utcDate(now: Date): string` → `"YYYY-MM-DD"`
   - `startToday(store: Store, user: User, now: Date): Promise<TodaySession>` where
-    `TodaySession = { day: number; wordOfTheDay: Word; layer: PathDay["layer"] | null; place?: string; newWords: Word[]; frame?: string; drills: string[]; dialogue?: string; reviews: { rank: number; lemma: string; gloss: string }[]; note?: string }`
+    `TodaySession = { day: number; wordOfTheDay: Word; immersion: { level: 1 | 2 | 3 | 4; wordsLearned: number }; layer: PathDay["layer"] | null; place?: string; newWords: Word[]; frame?: string; drills: string[]; dialogue?: string; reviews: { rank: number; lemma: string; gloss: string }[]; note?: string }`
   - `finishSession(store: Store, user: User, now: Date): Promise<Progress>`
+  - `immersionLevel(wordsLearned: number): 1 | 2 | 3 | 4` (bands in Global Constraints)
   - `wordOfTheDay(store: Store, date: string): Promise<Word>` (rule in Global Constraints; index = `fnv1a(date + ":wotd") % list.length`)
   - In `src/domain/points.ts`: `POINTS = { session: 10, review: 1, wordOfTheDay: 3, challengePlayed: 3, challengeWon: 5, spotted: 5, streakCap: 10 } as const` and `fnv1a(s: string): number` (shared hash)
 
@@ -157,6 +159,7 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 
 - [ ] **Step 1: Write failing tests:**
   - Day 1 returns its words, frame, dialogue and no reviews.
+  - `immersionLevel`: 0 → 1, 149 → 1, 150 → 2, 499 → 2, 500 → 3, 1199 → 3, 1200 → 4. `startToday` reports `immersion.wordsLearned` equal to the count of `learned` cards.
   - `wordOfTheDay` is the same for two users on the same date, and comes from the advanced list on a date where `fnv1a(date) % 7 === 0`.
   - **Idempotent (Review Focus 3):** `startToday` twice creates the cards once. `finishSession` twice on the same date gives `currentDay === 2`, `streak === 1` and `pointsTotal === 11` (10 + streak bonus 1).
   - Consecutive dates give streak 2. A gap of 2 days resets the streak to 1.
@@ -218,7 +221,7 @@ export interface Saying { id: number; italian: string; literal: string; meaning:
 | `get_scoreboard` | none | scoreboard |
 
 - `route.ts`: `POST`/`GET`/`DELETE` handlers look up `params.token` through `store.userByToken`. Unknown token gives `new Response("Unauthorized", {status: 401})`. Otherwise build `createMcpHandler(s => registerClaudioTools(s, ctx), { serverInfo: { name: "claudio", version: "1.0.0" }, instructions: CLAUDIO_INSTRUCTIONS })` and return `handler(req)`.
-- `CLAUDIO_INSTRUCTIONS` must say: you are Claudio, a warm Italian tutor who speaks English. Everything happens by speaking or writing; never offer buttons or ask the user to tap. When the user wants to practise, call `start_today`. Open with the *parola del giorno* and invite the user to use it in a sentence (call `use_word_of_the_day` when they get it right). Introduce the new words in context, run the frame drills, read the dialogue (slowly first in voice mode), act out the dialogue with the user playing themselves, and then quiz each review (rating via `record_review`, choosing again/hard/good/easy from how the user did). Call `finish_session`, tell the user their points, then offer `spin_wheel`. Explain meaning and *why* Italians say it that way; never just translate. Any Italian you write is composed in Italian, never translated into Italian. For `assurdo`, invent one short, absurd Italian sentence or passage using `knownLemmas` + `newLemma` (in the spirit of *Sono il diavolo nel mezzo*). The user may guess in any language, but you answer only in Italian, with hints in simple Italian, until they crack it; if they say "add it", call `add_word`. Keep sessions 5–10 minutes. Be encouraging after missed days, and never mention backlogs.
+- `CLAUDIO_INSTRUCTIONS` must say: you are Claudio, a warm Italian tutor who speaks English. Everything happens by speaking or writing; never offer buttons or ask the user to tap. Speak Italian according to `immersion.level` from `start_today`: level 1, English with Italian for greetings, praise and the day's phrases; level 2, simple Italian for greetings, praise and instructions, with English explanations; level 3, mostly Italian using words the learner knows, with English only for grammar and nuance; level 4, Italian only. Whenever the learner asks for English, explain in English, then return to the level. When the user wants to practise, call `start_today`. Open with the *parola del giorno* and invite the user to use it in a sentence (call `use_word_of_the_day` when they get it right). Introduce the new words in context, run the frame drills, read the dialogue (slowly first in voice mode), act out the dialogue with the user playing themselves, and then quiz each review (rating via `record_review`, choosing again/hard/good/easy from how the user did). Call `finish_session`, tell the user their points, then offer `spin_wheel`. Explain meaning and *why* Italians say it that way; never just translate. Any Italian you write is composed in Italian, never translated into Italian. For `assurdo`, invent one short, absurd Italian sentence or passage using `knownLemmas` + `newLemma` (in the spirit of *Sono il diavolo nel mezzo*). The user may guess in any language, but you answer only in Italian, with hints in simple Italian, until they crack it; if they say "add it", call `add_word`. Keep sessions 5–10 minutes. Be encouraging after missed days, and never mention backlogs.
 
 - [ ] **Step 1: Write failing tests** (call the route handler with `new Request(...)` using a `MemoryStore`, via the MCP JSON-RPC `tools/call`):
   - **Auth (Review Focus 2):** an unknown token gives status 401. Anna's token cannot affect Marco's cards (after Anna's `record_review`, Marco's `getCards` is unchanged).

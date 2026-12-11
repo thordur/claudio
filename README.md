@@ -13,7 +13,8 @@ It's a small personal project for a few friends who are beginners, working towar
 - No buttons and nothing to tap: only speaking and writing.
 
 **Rules we keep**
-- All Italian is written in Italian, never translated into Italian. The interface is in English.
+- All Italian is written in Italian, never translated into Italian.
+- Claudio speaks as much Italian as you can handle, and more as you learn. English explanations are there whenever you ask.
 - Proven methods for the basics, and our own invention for the fun.
 - Free and open data only (Wiktionary via kaikki.org, open frequency lists).
 

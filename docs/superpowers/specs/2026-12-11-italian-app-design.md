@@ -51,6 +51,17 @@ A small, personal Italian app for a few friends. It is not a product and won't c
 
 Everyone gets the same spin result each day, so results can be compared. New wedges can be added over time.
 
+**🎚️ Italian that grows with you (adaptive immersion):** Claudio knows how far each learner has come (words learned) and speaks as much Italian as they can handle. You can always say "in English, please" for an explanation.
+
+| Level | Words learned | How Claudio talks |
+|---|---|---|
+| 1 | under 150 | English, with Italian for greetings, praise and the day's phrases |
+| 2 | 150–499 | Simple Italian for greetings, praise and instructions; English for explanations |
+| 3 | 500–1,199 | Mostly Italian, using words you know; English only for grammar and nuance |
+| 4 | 1,200+ | Italian only, unless you ask |
+
+*Assurdo!* is always fully in Italian, whatever the level. *(Band limits are Claude's proposal, to tune after real use.)*
+
 **Help when stuck:** meanings are in English. Ask Claudio about any word or phrase and you get an explanation of what it really means and why Italians say it that way. It explains rather than just translating.
 
 **🏆 Points (Claude's proposal, to tune after real use):** everyone earns points for taking part. The scoreboard shows points, the current streak and words learned toward 2,000.
@@ -69,7 +80,7 @@ Each action counts once per day where that makes sense, so repeating a session d
 ## Rules
 
 - **Real Italian, never translated into Italian.** All Italian is written in Italian from the start. Translation only goes the other way, as a hint.
-- **The app's language is English.** The word data is in English, and nuance gets explained rather than translated.
+- **English is the fallback, not the goal.** Meanings in the word data are English, and English explanations are always available on request, but Claudio uses as much Italian as each learner can handle.
 - **Nothing licensed.** Only free and open sources, or content made for the app.
 - **Concise and realistic.** When in doubt, leave it out.
 

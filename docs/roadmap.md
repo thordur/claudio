@@ -9,6 +9,7 @@
 
 ## 1. Version one: Claudio goes live
 - [ ] The core: review scheduling (FSRS, at most 20 reviews a session), the daily session, and streaks
+- [ ] Adaptive immersion: Claudio's Italian grows with words learned, with English on request
 - [ ] Word of the day (from the 2,000, plus everyday advanced words about once a week)
 - [ ] The challenge wheel (including *Assurdo!*), points and scoreboard
 - [ ] Claudio's tools and persona, with a private link per person
