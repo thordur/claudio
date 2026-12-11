@@ -25,6 +25,7 @@ It's a small personal project for a few friends who are beginners, working towar
 - [Design](docs/superpowers/specs/2026-12-11-italian-app-design.md)
 - [Build plan](docs/superpowers/plans/2026-12-11-claudio-mcp-server.md)
 - [Development](DEVELOPMENT.md)
+- [Deploy and connect](docs/deploy.md)
 
 **Data sources and licences**
 - Words, glosses, examples and sayings: [Wiktionary](https://www.wiktionary.org/), via the [kaikki.org](https://kaikki.org/) extract by Tatu Ylonen. Licensed CC BY-SA 4.0 (and GFDL).
