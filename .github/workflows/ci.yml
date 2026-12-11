@@ -14,4 +14,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npx tsc --noEmit
-      - run: npx vitest run
+      - name: Start local Supabase (for the Supabase store tests)
+        run: npx supabase start -x realtime,storage-api,imgproxy,studio,mailpit,edge-runtime,logflare,vector,supavisor,postgres-meta
+      - name: Tests
+        run: |
+          export SUPABASE_URL=http://127.0.0.1:54321
+          export SUPABASE_SERVICE_ROLE_KEY=$(npx supabase status -o json | jq -r .SERVICE_ROLE_KEY)
+          npx vitest run

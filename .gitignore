@@ -8,3 +8,5 @@ data/
 coverage/
 *.tsbuildinfo
 next-env.d.ts
+supabase/.temp/
+supabase/.branches/
