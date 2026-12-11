@@ -9,7 +9,7 @@ One person in the small invited group who studies with Claudio and has their own
 _Avoid_: user, student, player
 
 **Maintainer**:
-The person who runs Claudio and reviews every lesson and change before it goes live.
+The person who runs Claudio and approves every code change before it goes live. Does not proofread lessons.
 _Avoid_: admin, owner
 
 **Learner link**:
@@ -45,7 +45,7 @@ _Avoid_: rating, score, self-assessment
 ## Lessons
 
 **Lesson**:
-One prepared step of the path: about 8 new words, a phrase frame, drills and a short dialogue, written in Italian and reviewed by the maintainer.
+One prepared step of the path: about 8 new words, a phrase frame, drills and a short dialogue, written in Italian by the writer and passed by the checker.
 _Avoid_: path day, unit, chapter
 
 **Position**:
@@ -59,3 +59,23 @@ _Avoid_: daily new words, speed
 **Leniency**:
 Claudio grades on meaning: small spelling or accent slips and voice mishearings still count as right.
 _Avoid_: strictness, tolerance
+
+**Path**:
+The never-ending ordered sequence of lessons, following word frequency past 2,000 for as long as anyone keeps learning.
+_Avoid_: course, curriculum
+
+**Writer**:
+The AI step that composes a lesson directly in Italian.
+_Avoid_: generator, author
+
+**Checker**:
+A separate AI step that judges a written lesson as a strict Italian teacher would, and passes or rejects it.
+_Avoid_: reviewer, validator, proofreader
+
+**Flag**:
+A learner telling Claudio that something in a lesson sounds wrong; a flagged lesson is withdrawn and replaced.
+_Avoid_: report, complaint
+
+**Buffer**:
+The lessons already written and passed ahead of the furthest learner's position, kept at about 30.
+_Avoid_: queue, backlog
