@@ -26,7 +26,7 @@
 - Two Supabase projects: `dev` (local + Vercel previews) and `prod` (main). No backups.
 - The Anthropic API key lives only in a local git-ignored `.env` and as the GitHub Actions secret `ANTHROPIC_API_KEY`; never in the repo or on Vercel.
 - Reviews use FSRS (`ts-fsrs`) with default parameters. Never invent a scheduler.
-- At most 20 reviews per session. A missed day never produces a backlog wall.
+- At most 20 reviews per session. A missed day never produces a backlog wall. When more than 20 reviews are due, the session is review-only: no new lesson until they are back under control (decided after the final review).
 - The "day" for shared things (wheel spin, streaks) is the **UTC date** (simple and shared; time-zone offsets accepted).
 - Wheel wedges in v1: `price_check`, `speed_swap`, `listen_and_pick`, `saying`, `real_world_mission`, `spotted_in_the_wild`, `assurdo`.
 - Scoreboard metrics: points, current streak (days in a row), words learned (cards with ≥1 successful review).

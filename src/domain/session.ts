@@ -1,11 +1,13 @@
 import type { Store } from "../store/store";
 import type { Lesson, Progress, User, Word } from "./types";
-import { dueForToday, newCard } from "./scheduler";
+import { dueForToday, newCard, REVIEW_CAP } from "./scheduler";
 import { fnv1a, POINTS } from "./points";
 
 export interface TodaySession {
   wordOfTheDay: Word;
   immersion: { level: 1 | 2 | 3 | 4; wordsLearned: number };
+  /** True when more than REVIEW_CAP reviews were due: no new lesson today, reviews only. */
+  reviewOnly: boolean;
   lessons: (Lesson & { words: Word[] })[];
   liveLesson?: { number: number; newWords: Word[] };
   reviews: { rank: number; lemma: string; gloss: string }[];
@@ -42,11 +44,15 @@ export async function startToday(store: Store, user: User, now: Date): Promise<T
   const date = utcDate(now);
   const progress = await store.getProgress(user.id);
 
+  // Review-only day: too many reviews are due, so the path waits until they are under control.
+  const dueBefore = (await store.getCards(user.id)).filter((c) => c.fsrs.due.getTime() <= now.getTime()).length;
+  const reviewOnly = dueBefore > REVIEW_CAP;
+
   const lessons: TodaySession["lessons"] = [];
   let liveLesson: TodaySession["liveLesson"];
   const taken: number[] = [];
   const newRanks: number[] = [];
-  for (let n = progress.position; n < progress.position + user.pace; n++) {
+  for (let n = progress.position; !reviewOnly && n < progress.position + user.pace; n++) {
     const l = await store.getLesson(n);
     taken.push(n);
     if (l && l.status === "ready") {
@@ -78,6 +84,7 @@ export async function startToday(store: Store, user: User, now: Date): Promise<T
   return {
     wordOfTheDay: await wordOfTheDay(store, date),
     immersion: { level: immersionLevel(wordsLearned), wordsLearned },
+    reviewOnly,
     lessons,
     ...(liveLesson ? { liveLesson } : {}),
     reviews,

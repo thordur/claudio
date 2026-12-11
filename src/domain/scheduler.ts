@@ -21,7 +21,10 @@ export function review(card: CardRow, rating: Rating, now: Date): CardRow {
 }
 
 /** Cards due now, most at risk of being forgotten first, at most `cap`. */
-export function dueForToday(cards: CardRow[], now: Date, cap = 20): CardRow[] {
+/** At most this many reviews in one session. */
+export const REVIEW_CAP = 20;
+
+export function dueForToday(cards: CardRow[], now: Date, cap = REVIEW_CAP): CardRow[] {
   return cards
     .filter((c) => c.fsrs.due.getTime() <= now.getTime())
     .map((c) => ({ c, r: scheduler.retrievability(c.fsrs, now) }))

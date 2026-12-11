@@ -42,6 +42,10 @@ _Avoid_: flashcard, quiz, test
 Claudio's judgement of one review answer: again, hard, good or easy. Only Claudio grades; learners don't grade themselves.
 _Avoid_: rating, score, self-assessment
 
+**Review day**:
+A session with reviews and no new lesson, because more than 20 reviews are due. The path waits until they are back under control.
+_Avoid_: catch-up day, backlog
+
 ## Lessons
 
 **Lesson**:

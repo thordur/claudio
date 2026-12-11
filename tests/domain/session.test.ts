@@ -3,7 +3,7 @@ import {
   utcDate, startToday, finishSession, immersionLevel, wordOfTheDay, lessonWordRanks,
 } from "@/src/domain/session";
 import { fnv1a } from "@/src/domain/points";
-import { review } from "@/src/domain/scheduler";
+import { newCard, review } from "@/src/domain/scheduler";
 import { anna, bo, lesson, makeStore } from "./fixtures";
 
 const day = (d: string) => new Date(`${d}T09:00:00Z`);
@@ -88,6 +88,29 @@ describe("session", () => {
     expect(p.position).toBe(3);
     expect(p.streak).toBe(1);
     expect(await store.pointsTotal("u1")).toBe(11);
+  });
+
+  it("with more than 20 reviews due, the day is review-only and the path waits", async () => {
+    const store = makeStore([lesson(1), lesson(2), lesson(3), lesson(4)]);
+    const past = day("2026-11-01");
+    for (let r = 1; r <= 21; r++) await store.upsertCard(review(newCard("u1", r, past), "good", past));
+    await store.saveProgress({ ...(await store.getProgress("u1")), position: 4 });
+    const s = await startToday(store, anna, day("2026-12-12"));
+    expect(s.reviewOnly).toBe(true);
+    expect(s.lessons).toEqual([]);
+    expect(s.liveLesson).toBeUndefined();
+    expect(s.reviews).toHaveLength(20);
+    expect((await finishSession(store, anna, day("2026-12-12"))).position).toBe(4);
+  });
+
+  it("with 20 or fewer reviews due, the lesson comes as usual", async () => {
+    const store = makeStore([lesson(1), lesson(2), lesson(3), lesson(4)]);
+    const past = day("2026-11-01");
+    for (let r = 1; r <= 20; r++) await store.upsertCard(review(newCard("u1", r, past), "good", past));
+    await store.saveProgress({ ...(await store.getProgress("u1")), position: 4 });
+    const s = await startToday(store, anna, day("2026-12-12"));
+    expect(s.reviewOnly).toBe(false);
+    expect(s.lessons.map((l) => l.number)).toEqual([4]);
   });
 
   it("consecutive days build a streak; a gap resets it", async () => {
