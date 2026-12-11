@@ -10,7 +10,7 @@ A small, personal Italian app for a few friends. It is not a product and won't c
 
 **First milestone on the way:** being able to get by out loud at a café, a grocery store and a pharmacy, including numbers, prices, days and months.
 
-**Pace (Claude's proposal):** about 8 new words a day reaches 2,000 in roughly 8–9 months. Each person can turn their own pace up or down.
+**Pace:** one lesson (about 8 new words) per session reaches 2,000 in roughly 8–9 months. A learner can take 2 lessons per session to speed up or catch up.
 
 **Guiding principle:** don't reinvent the wheel on the basics. Use proven methods: frequency order, spaced repetition with an established scheduling method, words learned in context, and listening before speaking. The originality goes into the fun and challenge layer, which is ours to invent.
 
@@ -26,7 +26,7 @@ A small, personal Italian app for a few friends. It is not a product and won't c
 
 **Only speaking and writing.** There are no buttons and nothing to tap. Everything happens by talking or typing to Claudio.
 
-**The daily session** (the same new content for everyone that day):
+**The daily session** (each learner's next lesson, at their own pace):
 0. 🌟 *Parola del giorno* (word of the day): one word, the same for everyone. Usually it's a word from the 2,000 list, and about once a week it's an everyday "advanced" word outside the list, such as *parcheggio* (parking lot) or *lavatrice* (washing machine). Use it in a sentence to earn points.
 1. A few new words, taken in frequency order
 2. A phrase frame with slot drills, such as *Vorrei un ___* → *due caffè* → *un caffè grande*
@@ -86,7 +86,7 @@ Each action counts once per day where that makes sense, so repeating a session d
 
 ## Approaches considered (how daily content gets made)
 
-1. **Prepared path (chosen).** The whole path is written in Italian and voiced in advance, and the maintainer checks it once. Everyone follows the same days, and only reviews are personal. It's simple, the Italian is checked before anyone learns it, and everyone shares the same dialogue to talk about. The downside is that new material has to be written when the path runs out.
+1. **Prepared path (chosen, revised in the tech grilling).** Lessons are written in Italian ahead of time by an AI writer and passed by a separate AI checker (the learners can't proofread Italian yet). A weekly job keeps about 30 lessons ready, so the path never ends. Each learner moves at their own pace, and word of the day and the wheel stay shared by date.
 2. **Made fresh daily by AI per person.** This never runs out, but the Italian goes unchecked, which is risky for beginners, and people no longer share the same day.
 3. **Prepared path plus a daily AI extra** (for example a café role-play). Kept for later.
 
@@ -96,7 +96,7 @@ Each action counts once per day where that makes sense, so repeating a session d
 
 - **Words and meanings:** kaikki.org Wiktionary extracts, ordered by an open Italian frequency list (for example Wiktionary's)
 - **Audio:** Claude's own voice mode. No audio files are needed.
-- **Dialogues and drills:** written by AI directly in Italian, then checked by the maintainer. Native sentences from Tatoeba can be mixed in.
+- **Dialogues and drills:** written by AI directly in Italian, then passed by a second, independent AI check. Learners can flag anything that sounds wrong, and the lesson is rewritten.
 
 ## Not in version one
 
@@ -116,7 +116,9 @@ More wheel wedges: a headline the app picks itself (needs licensing) · photo of
   - today's session, the word of the day and the daily wheel spin (both the same for everyone), Spotted-in-the-wild posts, points, and the scoreboard
   - Claudio's session instructions, so every Claude teaches the same way
 - **Hosting:** the server on Vercel, the data in Supabase. The free tiers cover a small group.
-- **The prepared path** is written in Italian by Claude ahead of time, and the maintainer checks it.
+- **The path** is endless (top 10,000 words, 8 per lesson). A weekly GitHub Action writes and checks lessons with Claude Opus 5.5, keeping ~30 ready. If none is ready, the learner's own Claude writes one live.
+- **Learners** each get a private link (real sign-in later), go at their own pace (1 or 2 lessons per session), and are graded only by Claudio, leniently, on meaning.
+- **Environments:** two Supabase projects (dev and prod), a dev container for local work, and tests on every PR. No backups: it's a fun project.
 - **Reminders** are outside the app: a daily phone reminder.
 - **Later:** ChatGPT could use the same server if their plans support custom MCP with write tools.
 

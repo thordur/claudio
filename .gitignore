@@ -1,0 +1,14 @@
+.superpowers/
+node_modules/
+.env
+.env.local
+data/
+.next/
+.vercel/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+supabase/.temp/
+supabase/.branches/
+.env.*
+!.env.example
