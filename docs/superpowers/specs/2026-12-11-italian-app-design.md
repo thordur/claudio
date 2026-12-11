@@ -24,7 +24,10 @@ A small, personal Italian app for a few friends. It is not a product and won't c
 
 ## Version one
 
+**Only speaking and writing.** There are no buttons and nothing to tap. Everything happens by talking or typing to Claudio.
+
 **The daily session** (the same new content for everyone that day):
+0. 🌟 *Parola del giorno* (word of the day): one word, the same for everyone. Usually it's a word from the 2,000 list, and about once a week it's an everyday "advanced" word outside the list, such as *parcheggio* (parking lot) or *lavatrice* (washing machine). Use it in a sentence to earn points.
 1. A few new words, taken in frequency order
 2. A phrase frame with slot drills, such as *Vorrei un ___* → *due caffè* → *un caffè grande*
 3. A short dialogue set in the current place, which Claudio reads aloud in voice mode
@@ -38,19 +41,30 @@ A small, personal Italian app for a few friends. It is not a product and won't c
 4. Places, unlocked in order: café, then grocery store, then pharmacy. Prices bring in bigger numbers, and opening hours bring in days and months.
 
 **🎡 The challenge wheel (our own invention):** after the daily session, you spin a wheel once. It lands on one short challenge, uses only words you have already learned, and needs no licensed content:
-- *Price check*: hear a price in Italian, type the number
+- *Price check*: hear a price in Italian, then say or write the number
 - *Speed swap*: fill a phrase frame with as many words as you can before the timer ends
 - *Listen and pick*: hear a short café exchange and pick what was asked for
 - *Saying of the week*: an Italian saying from Wiktionary, with the AI explaining why it's said that way
-- *Spotted in the wild*: one of you finds a real Italian headline or fun short passage that uses words from your 2,000 and pastes it in, with a link to where it came from. The app highlights the words you know. The others guess what it means, with AI hints step by step. Keep it short, a headline or a sentence or two, the same as sharing it in a group chat between friends. This brings in real, untranslated Italian without the app collecting anything itself.
-- *Language bridge*: a random, bizarre phrase, written in Italian, built around a word you already know (*sono*) plus one or two you don't (*angolo*). Underneath it is the same phrase in the other languages the learners know (a configurable list, for example English and German). You work out the new word from the patterns and look-alikes, and the odder the sentence, the better it sticks. For example: *Sono da solo nell'angolo* · I am alone in the corner · Ich bin allein in der Ecke. Or: *Sono il diavolo nel mezzo* · I am the devil in the middle · Ich bin der Teufel in der Mitte. A new word you've worked out can be added to your reviews with one tap. The Italian is always the original, and the other languages are only bridges.
+- *Spotted in the wild*: one of you finds a real Italian headline or fun short passage that uses words from your 2,000 and pastes it in, with a link to where it came from. Claudio points out the words you already know. The others guess what it means, with AI hints step by step. Keep it short, a headline or a sentence or two, the same as sharing it in a group chat between friends. This brings in real, untranslated Italian without the app collecting anything itself.
+- *Assurdo!* (absurd passage): Claudio makes up a random, absurd Italian sentence or short passage, built around words you already know (*sono*) plus one or two you don't (*angolo*). The fun is working out what it means. Starters: *Sono da solo nell'angolo*, *Sono il diavolo nel mezzo*. You can guess in your own language, but Claudio always answers in Italian, with hints in simple Italian, until you crack it. Say "add it" and the new word goes into your reviews.
 - *Real-world mission*: do it for real (at a café) or save it for the next trip
 
 Everyone gets the same spin result each day, so results can be compared. New wedges can be added over time.
 
-**Help when stuck:** meanings are in English. Tapping a word or phrase gets an AI explanation of what it really means and why Italians say it that way. It explains rather than just translating.
+**Help when stuck:** meanings are in English. Ask Claudio about any word or phrase and you get an explanation of what it really means and why Italians say it that way. It explains rather than just translating.
 
-**Together:** a "who's used it more" comparison (days in a row, words learned toward 2,000, and wheel challenges won). Nothing else social. The app is built for a small invited group, not hard-wired for exactly two or three.
+**🏆 Points (Claude's proposal, to tune after real use):** everyone earns points for taking part. The scoreboard shows points, the current streak and words learned toward 2,000.
+
+| Action | Points |
+|---|---|
+| Finish the daily session | 10 |
+| Answer a review (any answer counts) | 1 |
+| Use the word of the day in a sentence | 3 |
+| Play the wheel challenge / win it | 3 / +5 |
+| Share a *Spotted in the wild* post | 5 |
+| Streak bonus each day | +1 per day in a row, up to +10 |
+
+Each action counts once per day where that makes sense, so repeating a session doesn't farm points. Nothing else is social. The app is built for a small invited group, not hard-wired for a fixed number of people.
 
 ## Rules
 
@@ -88,7 +102,7 @@ More wheel wedges: a headline the app picks itself (needs licensing) · photo of
 - **One shared connector** (a remote MCP server), which each person adds to their own Claude once. It works on the Free plan (one custom connector) and in voice mode. It holds:
   - the 2,000-word list (kaikki Wiktionary data plus a frequency list) and the prepared path (layers, frames, places, dialogues)
   - each person's review schedule, using FSRS, the open, research-backed method that Anki uses
-  - today's session, the daily wheel spin (the same for everyone), Spotted-in-the-wild posts, and the scoreboard
+  - today's session, the word of the day and the daily wheel spin (both the same for everyone), Spotted-in-the-wild posts, points, and the scoreboard
   - Claudio's session instructions, so every Claude teaches the same way
 - **Hosting:** the server on Vercel, the data in Supabase. The free tiers cover a small group.
 - **The prepared path** is written in Italian by Claude ahead of time, and the maintainer checks it.

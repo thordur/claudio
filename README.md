@@ -7,7 +7,10 @@ It's a small personal project for a few friends who are beginners, working towar
 **How it works**
 - Each person adds their own private Claudio link to Claude once, as a custom connector.
 - *"Ciao Claudio, let's do today's Italian"* starts a 5–10 minute session: new words, phrase drills, a short dialogue, and spaced-repetition review.
-- Then you spin the 🎡 **challenge wheel**, which lands on the same challenge for everyone that day. A shared scoreboard shows who has been using it more.
+- Each day starts with a 🌟 **word of the day**, the same for everyone.
+- Then you spin the 🎡 **challenge wheel**, which lands on the same challenge for everyone that day, such as *Assurdo!*, where you work out an absurd Italian sentence.
+- 🏆 **Points** for taking part, and a shared scoreboard.
+- No buttons and nothing to tap: only speaking and writing.
 
 **Rules we keep**
 - All Italian is written in Italian, never translated into Italian. The interface is in English.
