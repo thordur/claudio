@@ -21,7 +21,7 @@ export class MemoryStore implements Store {
   private spins = new Map<string, Spin>();
   private challenges = new Map<string, { userId: string; won: boolean }>();
   private spotted: Spotted[] = [];
-  private points = new Map<string, { userId: string; amount: number }>();
+  private points = new Map<string, { userId: string; date: string; amount: number }>();
   private nextId = 1;
 
   constructor(seed: MemorySeed) {
@@ -151,12 +151,17 @@ export class MemoryStore implements Store {
   async awardPoints(userId: string, date: string, key: string, amount: number) {
     const k = `${userId}:${date}:${key}`;
     if (this.points.has(k)) return false;
-    this.points.set(k, { userId, amount });
+    this.points.set(k, { userId, date, amount });
     return true;
   }
   async pointsTotal(userId: string) {
     let t = 0;
     for (const p of this.points.values()) if (p.userId === userId) t += p.amount;
+    return t;
+  }
+  async pointsOn(userId: string, date: string) {
+    let t = 0;
+    for (const p of this.points.values()) if (p.userId === userId && p.date === date) t += p.amount;
     return t;
   }
 }

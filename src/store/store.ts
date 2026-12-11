@@ -43,4 +43,5 @@ export interface Store {
   /** False if this user already got this key on this date. */
   awardPoints(userId: string, date: string, key: string, amount: number): Promise<boolean>;
   pointsTotal(userId: string): Promise<number>;
+  pointsOn(userId: string, date: string): Promise<number>;
 }
