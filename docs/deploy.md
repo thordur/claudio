@@ -1,6 +1,6 @@
 # Deploy and connect
 
-One-time setup for the maintainer. Everything here uses free tiers.
+One-time setup for whoever hosts a Claudio: the maintainer's live server, or your own copy if you want to run one. Everything here uses free tiers. To work on the code you don't need any of this: see [Run it locally](../README.md#run-it-locally).
 
 ## 1. Supabase (one project)
 
@@ -8,12 +8,12 @@ Development uses a local Supabase in Docker (see [Run it locally](../README.md#r
 
 1. Create a project at supabase.com, for example `claudio`.
 2. Note the project URL and the `service_role` key (Project Settings → API). Treat the key like a password.
-3. Apply the schema: `npx supabase link --project-ref <ref>` then `npx supabase db push`.
+3. Apply the schema: `npx supabase login`, then `npx supabase link --project-ref <ref>` (it asks for the database password you chose), then `npx supabase db push`.
 
 ## 2. Content
 
-1. In GitHub: Actions → **Build word list** → Run workflow. It opens a pull request with `content/*.json`. Review and merge it.
-2. Load it into the hosted database: put the project's URL and key in `.env`, then `npx tsx scripts/seed.ts`.
+1. In GitHub: Actions → **Build word list** → Run workflow. It pushes a branch `content/wordlist-<run>` with `content/*.json` and opens a pull request for it. If GitHub doesn't let Actions open pull requests, open one from that branch yourself (or allow it under Settings → Actions → General). Review and merge it.
+2. Load it into the hosted database: put the hosted project's URL and key in `.env`, then `npx tsx scripts/seed.ts`. Put the local values back in `.env` afterwards, so local runs never touch the live data.
 
 ## 3. Lesson top-up: GitHub and Anthropic (no API key)
 
@@ -39,7 +39,7 @@ To write lessons from your own computer instead, run `ant auth login` once, then
 
 ## 5. Learners
 
-With the hosted project in `.env` and `APP_URL=https://<app>.vercel.app`:
+With the hosted project in `.env` and `APP_URL=https://<app>.vercel.app` (put the local values back afterwards):
 
 ```bash
 npx tsx scripts/learner.ts add <name>      # prints the learner's private link
