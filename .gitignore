@@ -10,5 +10,7 @@ coverage/
 next-env.d.ts
 supabase/.temp/
 supabase/.branches/
+# Dictionary copy for developing the parser: lives on its own branch, never on main
+content/source/
 .env.*
 !.env.example

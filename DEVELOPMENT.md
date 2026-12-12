@@ -10,7 +10,7 @@ There is no hosted development database. Branch previews on Vercel have no datab
 
 ## Tests
 
-- `npx vitest run` runs everything. Supabase store tests run only when `SUPABASE_URL` is set.
+- `npx vitest run` runs everything. The Supabase store tests run only when `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` are exported and point at the local database (127.0.0.1 or localhost), because they delete every row.
 - `npx tsc --noEmit` type-checks.
 - CI runs both on every pull request.
 

@@ -22,7 +22,7 @@ It's a small personal project for a few friends who are beginners, working towar
 
 ## Run it locally
 
-Everything runs on your own machine. The database is a local Supabase that the Supabase CLI starts in Docker. The hosted Supabase projects are only for the deployed server (see [Deploy and connect](docs/deploy.md)).
+Everything runs on your own machine. The database is a local Supabase that the Supabase CLI starts in Docker. The hosted Supabase project is only for the deployed server (see [Deploy and connect](docs/deploy.md)).
 
 **You need:** Docker and Node 22 (or open the repo in the dev container, which has both). The word list must be in `content/` (`words.json`, `advanced-words.json`, `sayings.json`). It is added by the "Build word list" GitHub Action's pull request.
 

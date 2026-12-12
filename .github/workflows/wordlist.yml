@@ -1,6 +1,7 @@
 name: Build word list
 # Run by hand (Actions → Build word list → Run workflow). Downloads the sources,
-# builds content/*.json and opens a pull request with the result.
+# builds content/*.json and opens a pull request with the result. A slim copy of the dictionary
+# goes to a separate branch, content/source-<run>, for developing the parser; it is never merged.
 on:
   workflow_dispatch:
 permissions:
@@ -37,9 +38,15 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add content/
+          git add content/*.json
           git commit -m "content: build word list, advanced words and sayings"
           git push -u origin "$branch"
+          # The dictionary copy goes on its own branch so the pull request stays small.
+          git checkout -b "content/source-${{ github.run_id }}"
+          git add -f content/source
+          git commit -m "content: dictionary copy for developing the parser (do not merge)"
+          git push -u origin "content/source-${{ github.run_id }}"
+          git checkout "$branch"
           {
             echo "Built by the Build word list workflow from kaikki.org (Wiktionary, CC BY-SA) and FrequencyWords it_50k (CC BY-SA 4.0)."
             echo
