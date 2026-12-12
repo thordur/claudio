@@ -22,6 +22,13 @@ jobs:
           curl -fsSL -o data/kaikki-italian.jsonl https://kaikki.org/dictionary/Italian/kaikki.org-dictionary-Italian.jsonl
           curl -fsSL -o data/it_50k.txt https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/it/it_50k.txt
       - run: npx tsx scripts/build-wordlist.ts
+      - name: Save a slim copy of the dictionary (for developing the parser)
+        run: |
+          npx tsx scripts/kaikki-subset.ts data/kaikki-italian.jsonl data/it_50k.txt data/kaikki-subset.jsonl
+          mkdir -p content/source
+          gzip -9c data/kaikki-subset.jsonl > content/source/kaikki-subset.jsonl.gz
+          cp data/it_50k.txt content/source/it_50k.txt
+          ls -lh content/source
       - name: Open a pull request
         env:
           GH_TOKEN: ${{ github.token }}
