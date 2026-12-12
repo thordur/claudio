@@ -20,6 +20,23 @@ It's a small personal project for a few friends who are beginners, working towar
 
 **Built with:** an MCP server (Next.js + `mcp-handler`) on Vercel, Supabase, and FSRS for reviews.
 
+## Run it locally
+
+Everything runs on your own machine. The database is a local Supabase that the Supabase CLI starts in Docker. The hosted Supabase projects are only for the deployed server (see [Deploy and connect](docs/deploy.md)).
+
+**You need:** Docker and Node 22 (or open the repo in the dev container, which has both). The word list must be in `content/` (`words.json`, `advanced-words.json`, `sayings.json`). It is added by the "Build word list" GitHub Action's pull request.
+
+1. `npm install`
+2. `npx supabase start` starts the local database in Docker and prints its API URL and `service_role` key.
+3. `cp .env.example .env`, then set `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` from step 2, and `APP_URL=http://localhost:3000`.
+4. `npx supabase db reset` applies the schema.
+5. `npx tsx scripts/seed.ts` loads the words and sayings.
+6. `npx tsx scripts/learner.ts add <name>` adds a learner and prints their private link.
+7. `npm run dev` starts the server on port 3000.
+8. `npx @modelcontextprotocol/inspector`, with transport "Streamable HTTP" and URL `http://localhost:3000/u/<token>/mcp`. Call `start_today` to see a session.
+
+No lessons are written locally until you run the top-up (`npx tsx scripts/top-up.ts`, after `ant auth login`). Without them, `start_today` asks Claude to write a live lesson. `npx supabase stop` shuts the database down. More in [Development](DEVELOPMENT.md).
+
 **Docs**
 - [Roadmap](docs/roadmap.md)
 - [Design](docs/superpowers/specs/2026-12-11-italian-app-design.md)
