@@ -6,7 +6,7 @@ Claudio is a remote MCP server (Next.js on Vercel + Supabase). There is no UI: y
 
 Follow [Run it locally](README.md#run-it-locally) in the README.
 
-To try it from a phone or in Claude voice mode, push a branch: Vercel builds a preview URL that uses the `dev` database.
+There is no hosted development database. Branch previews on Vercel have no database, so to try a change from a phone or in Claude voice mode, merge it and use the live server.
 
 ## Tests
 
