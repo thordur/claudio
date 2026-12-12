@@ -47,14 +47,17 @@ const FUNCTION_POS = new Set(["pron", "det", "article", "contraction"]);
 const JUNK_TAGS = new Set(["misspelling", "abbreviation", "initialism", "acronym", "ellipsis", "alt-of", "clipping", "letter"]);
 // Sense labels that make a sense a poor first choice.
 const MARKED_TAGS = new Set(["figuratively", "archaic", "obsolete", "poetic", "dated", "historical", "rare", "slang", "literary", "vulgar", "derogatory", "dialectal", "regional"]);
-const POS_ORDER = ["verb", "noun", "adj", "adv", "pron", "prep", "conj", "det", "article", "intj", "num"];
+// When a word has several readings, the first kind here wins (essere is a verb before a noun, io a pronoun).
+const POS_ORDER = ["verb", "article", "pron", "det", "prep", "conj", "adv", "intj", "adj", "noun", "num"];
 
 const catName = (c: string | { name?: string }) => (typeof c === "string" ? c : c.name ?? "");
 const firstGloss = (s: KaikkiSense) => s.glosses?.find((g) => g.trim()) ?? "";
 
 const isLetterSense = (s: KaikkiSense) =>
   (s.categories ?? []).some((c) => /letter names$/i.test(catName(c))) ||
-  /^the name of the .*letter/i.test(firstGloss(s)) || /^the \w+ letter of the/i.test(firstGloss(s));
+  /^the name of the .*letter/i.test(firstGloss(s)) || /^the \w+ letter of the/i.test(firstGloss(s)) ||
+  // Solfège names (do, re, mi, la, si) are not the words to learn.
+  /musical note|^the \w+ note\b/i.test(firstGloss(s));
 
 const INFLECTION = /\b(?:person|participle|gerund|infinitive|plural|singular|imperative|masculine|feminine)\b.* of ([\p{L}']+)\s*$/iu;
 const GLOSS_TARGET = [
@@ -143,9 +146,17 @@ async function index(kaikki: AsyncIterable<string>): Promise<Index> {
 
 const posRank = (pos: string) => (POS_ORDER.indexOf(pos) === -1 ? POS_ORDER.length : POS_ORDER.indexOf(pos));
 
-/** A word's readings, the one with the most unlabelled senses first. */
+/**
+ * A word's readings, best first: unlabelled ones before labelled ones, then by kind of word
+ * (POS_ORDER). Among only-labelled readings (gente is all "archaic" in the data), the one with most senses.
+ */
 const readings = (word: string, idx: Index): LemmaInfo[] =>
-  [...(idx.selfs.get(word) ?? [])].sort((a, b) => b.clean - a.clean || b.real - a.real || posRank(a.pos) - posRank(b.pos));
+  [...(idx.selfs.get(word) ?? [])].sort((a, b) => {
+    const byClean = Number(b.clean > 0) - Number(a.clean > 0);
+    if (byClean) return byClean;
+    if (a.clean === 0) return b.real - a.real || posRank(a.pos) - posRank(b.pos);
+    return posRank(a.pos) - posRank(b.pos) || b.clean - a.clean || b.real - a.real;
+  });
 
 const bestReading = (word: string, idx: Index): LemmaInfo | undefined => readings(word, idx)[0];
 

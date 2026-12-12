@@ -1,0 +1,1058 @@
+[
+ {
+  "rank": 100001,
+  "lemma": "ciabatta",
+  "pos": "noun",
+  "gloss": "slipper, thong, mule; ciabatta (flat bread)",
+  "example": "Uscii tutto sgraziato, senza equilibrio, perché non avevo mai messo nemmeno un paio di ciabatte.",
+  "advanced": true
+ },
+ {
+  "rank": 100002,
+  "lemma": "cittadella",
+  "pos": "noun",
+  "gloss": "citadel; stronghold",
+  "advanced": true
+ },
+ {
+  "rank": 100003,
+  "lemma": "peschereccio",
+  "pos": "noun",
+  "gloss": "fishing boat, smack; trawler; fishing fleet, drifer",
+  "advanced": true
+ },
+ {
+  "rank": 100004,
+  "lemma": "salvia",
+  "pos": "noun",
+  "gloss": "sage",
+  "advanced": true
+ },
+ {
+  "rank": 100005,
+  "lemma": "struzzo",
+  "pos": "noun",
+  "gloss": "ostrich",
+  "advanced": true
+ },
+ {
+  "rank": 100006,
+  "lemma": "scrofa",
+  "pos": "noun",
+  "gloss": "sow (female pig)",
+  "advanced": true
+ },
+ {
+  "rank": 100007,
+  "lemma": "pompelmo",
+  "pos": "noun",
+  "gloss": "grapefruit (fruit & tree)",
+  "advanced": true
+ },
+ {
+  "rank": 100008,
+  "lemma": "rugiada",
+  "pos": "noun",
+  "gloss": "dew",
+  "advanced": true
+ },
+ {
+  "rank": 100009,
+  "lemma": "caffettiera",
+  "pos": "noun",
+  "gloss": "coffee pot, coffee maker",
+  "advanced": true
+ },
+ {
+  "rank": 100010,
+  "lemma": "destinatario",
+  "pos": "noun",
+  "gloss": "addressee; consignee; payee; destinatary (who is the destination of a performance)",
+  "advanced": true
+ },
+ {
+  "rank": 100011,
+  "lemma": "sakè",
+  "pos": "noun",
+  "gloss": "sake, rice wine",
+  "advanced": true
+ },
+ {
+  "rank": 100012,
+  "lemma": "biglia",
+  "pos": "noun",
+  "gloss": "billiard/snooker ball; marble (small glass sphere)",
+  "advanced": true
+ },
+ {
+  "rank": 100013,
+  "lemma": "cornicione",
+  "pos": "noun",
+  "gloss": "cornice, eaves; jetty",
+  "advanced": true
+ },
+ {
+  "rank": 100014,
+  "lemma": "centrifuga",
+  "pos": "noun",
+  "gloss": "centrifuge; spin dryer",
+  "advanced": true
+ },
+ {
+  "rank": 100015,
+  "lemma": "rosetta",
+  "pos": "noun",
+  "gloss": "rosetta; rosette (rose-shaped ribbon)",
+  "advanced": true
+ },
+ {
+  "rank": 100016,
+  "lemma": "scialle",
+  "pos": "noun",
+  "gloss": "shawl",
+  "advanced": true
+ },
+ {
+  "rank": 100017,
+  "lemma": "spremuta",
+  "pos": "noun",
+  "gloss": "fruit juice (with pulp) (freshly squeezed)",
+  "advanced": true
+ },
+ {
+  "rank": 100018,
+  "lemma": "purè",
+  "pos": "noun",
+  "gloss": "puree, purée; mashed potatoes",
+  "advanced": true
+ },
+ {
+  "rank": 100019,
+  "lemma": "macedonia",
+  "pos": "noun",
+  "gloss": "fruit salad (often tinned)",
+  "advanced": true
+ },
+ {
+  "rank": 100020,
+  "lemma": "stazza",
+  "pos": "noun",
+  "gloss": "tonnage",
+  "advanced": true
+ },
+ {
+  "rank": 100021,
+  "lemma": "focaccia",
+  "pos": "noun",
+  "gloss": "focaccia; a type of cake",
+  "advanced": true
+ },
+ {
+  "rank": 100022,
+  "lemma": "cavalluccio",
+  "pos": "noun",
+  "gloss": "small horse; a traditional anise cookie from Siena typically consumed at Christmas",
+  "advanced": true
+ },
+ {
+  "rank": 100023,
+  "lemma": "minivan",
+  "pos": "noun",
+  "gloss": "minivan",
+  "advanced": true
+ },
+ {
+  "rank": 100024,
+  "lemma": "boccale",
+  "pos": "noun",
+  "gloss": "a serving vessel:; a quantity of liquid held by such a vessel:",
+  "advanced": true
+ },
+ {
+  "rank": 100025,
+  "lemma": "lanciarazzi",
+  "pos": "noun",
+  "gloss": "rocket launcher",
+  "advanced": true
+ },
+ {
+  "rank": 100026,
+  "lemma": "assenzio",
+  "pos": "noun",
+  "gloss": "wormwood; absinthe (beverage)",
+  "advanced": true
+ },
+ {
+  "rank": 100027,
+  "lemma": "infradito",
+  "pos": "noun",
+  "gloss": "flip-flop, thong (footwear)",
+  "advanced": true
+ },
+ {
+  "rank": 100028,
+  "lemma": "poggia",
+  "pos": "noun",
+  "gloss": "in lateen-rigged vessels, cable tied to the lower part of the yard that brings the sail to leeward; the leeward side of a vessel",
+  "advanced": true
+ },
+ {
+  "rank": 100029,
+  "lemma": "granita",
+  "pos": "noun",
+  "gloss": "granita; any dessert comprised of ground-up ice and a sweet syrup, like snow cones or shaved ice",
+  "example": "una granita di mandorla",
+  "advanced": true
+ },
+ {
+  "rank": 100030,
+  "lemma": "barbabietola",
+  "pos": "noun",
+  "gloss": "beetroot; beet",
+  "advanced": true
+ },
+ {
+  "rank": 100031,
+  "lemma": "sinagoga",
+  "pos": "noun",
+  "gloss": "synagogue",
+  "advanced": true
+ },
+ {
+  "rank": 100032,
+  "lemma": "monovolume",
+  "pos": "noun",
+  "gloss": "minivan; MPV (multi purpose vehicle) (or any of several other motor vehicles having a single volume for people and cargo)",
+  "advanced": true
+ },
+ {
+  "rank": 100033,
+  "lemma": "mas",
+  "pos": "noun",
+  "gloss": "motor torpedo boat",
+  "advanced": true
+ },
+ {
+  "rank": 100034,
+  "lemma": "figaro",
+  "pos": "noun",
+  "gloss": "barber; a bolero (short jacket)",
+  "advanced": true
+ },
+ {
+  "rank": 100035,
+  "lemma": "cetriolino",
+  "pos": "noun",
+  "gloss": "gherkin",
+  "advanced": true
+ },
+ {
+  "rank": 100036,
+  "lemma": "cambiale",
+  "pos": "noun",
+  "gloss": "bill of exchange; promissory note",
+  "advanced": true
+ },
+ {
+  "rank": 100037,
+  "lemma": "tortino",
+  "pos": "noun",
+  "gloss": "pie (savoury/savory)",
+  "advanced": true
+ },
+ {
+  "rank": 100038,
+  "lemma": "melanzana",
+  "pos": "noun",
+  "gloss": "aubergine/eggplant; dummy (as though “eggplant-head”)",
+  "advanced": true
+ },
+ {
+  "rank": 100039,
+  "lemma": "outfit",
+  "pos": "noun",
+  "gloss": "outfit (set of clothing)",
+  "advanced": true
+ },
+ {
+  "rank": 100040,
+  "lemma": "tailleur",
+  "pos": "noun",
+  "gloss": "a woman's tailored suit or trouser suit",
+  "advanced": true
+ },
+ {
+  "rank": 100041,
+  "lemma": "spezzatino",
+  "pos": "noun",
+  "gloss": "stew (of meat), steak tips",
+  "advanced": true
+ },
+ {
+  "rank": 100042,
+  "lemma": "fagiano",
+  "pos": "noun",
+  "gloss": "pheasant",
+  "advanced": true
+ },
+ {
+  "rank": 100043,
+  "lemma": "gazzella",
+  "pos": "noun",
+  "gloss": "gazelle (mammal); police car (Carabinieri)",
+  "advanced": true
+ },
+ {
+  "rank": 100044,
+  "lemma": "fettina",
+  "pos": "noun",
+  "gloss": "escalope, cutlet (thin slice of meat for cooking)",
+  "example": "fettina panata",
+  "advanced": true
+ },
+ {
+  "rank": 100045,
+  "lemma": "cavatappi",
+  "pos": "noun",
+  "gloss": "corkscrew; a type of pasta in the form of spiral macaroni",
+  "advanced": true
+ },
+ {
+  "rank": 100046,
+  "lemma": "trippa",
+  "pos": "noun",
+  "gloss": "tripe (food); paunch, belly",
+  "advanced": true
+ },
+ {
+  "rank": 100047,
+  "lemma": "falce",
+  "pos": "noun",
+  "gloss": "scythe (larger tool than sickle); sickle (smaller tool than scythe); war scythe, scythe",
+  "advanced": true
+ },
+ {
+  "rank": 100048,
+  "lemma": "vanga",
+  "pos": "noun",
+  "gloss": "shovel",
+  "advanced": true
+ },
+ {
+  "rank": 100049,
+  "lemma": "zappa",
+  "pos": "noun",
+  "gloss": "an agricultural implement, such as a hoe",
+  "advanced": true
+ },
+ {
+  "rank": 100050,
+  "lemma": "rabarbaro",
+  "pos": "noun",
+  "gloss": "rhubarb (Rheum rhabarbarum)",
+  "advanced": true
+ },
+ {
+  "rank": 100051,
+  "lemma": "cocomero",
+  "pos": "noun",
+  "gloss": "watermelon, specifically; watermelon, specifically:",
+  "example": "E Herb apriva un buco nel cocomero e si fotteva il cocomero e poi obbligava Talbot, Talbot il tappo, a mangiarselo.",
+  "advanced": true
+ },
+ {
+  "rank": 100052,
+  "lemma": "teca",
+  "pos": "noun",
+  "gloss": "a small reliquary",
+  "advanced": true
+ },
+ {
+  "rank": 100053,
+  "lemma": "calderone",
+  "pos": "noun",
+  "gloss": "cauldron; hotchpotch",
+  "advanced": true
+ },
+ {
+  "rank": 100054,
+  "lemma": "zabaione",
+  "pos": "noun",
+  "gloss": "zabaglione (custard-like dessert made with egg yolks, sugar and Marsala wine); eggnog",
+  "advanced": true
+ },
+ {
+  "rank": 100055,
+  "lemma": "dolcevita",
+  "pos": "noun",
+  "gloss": "polo neck sweater, turtleneck sweater",
+  "example": "collo a dolcevita",
+  "advanced": true
+ },
+ {
+  "rank": 100056,
+  "lemma": "bandana",
+  "pos": "noun",
+  "gloss": "bandana",
+  "advanced": true
+ },
+ {
+  "rank": 100057,
+  "lemma": "forbice",
+  "pos": "noun",
+  "gloss": "scissor; range",
+  "advanced": true
+ },
+ {
+  "rank": 100058,
+  "lemma": "brioche",
+  "pos": "noun",
+  "gloss": "a croissant, Danish pastry, or other sweet bun",
+  "advanced": true
+ },
+ {
+  "rank": 100059,
+  "lemma": "tifone",
+  "pos": "noun",
+  "gloss": "typhoon (hurricane in the Pacific)",
+  "advanced": true
+ },
+ {
+  "rank": 100060,
+  "lemma": "sari",
+  "pos": "noun",
+  "gloss": "sari",
+  "advanced": true
+ },
+ {
+  "rank": 100061,
+  "lemma": "turbante",
+  "pos": "noun",
+  "gloss": "turban",
+  "advanced": true
+ },
+ {
+  "rank": 100062,
+  "lemma": "guarnizione",
+  "pos": "noun",
+  "gloss": "trimming; garnish",
+  "advanced": true
+ },
+ {
+  "rank": 100063,
+  "lemma": "brasato",
+  "pos": "noun",
+  "gloss": "a dish of braised beef (or sometimes veal)",
+  "advanced": true
+ },
+ {
+  "rank": 100064,
+  "lemma": "birrificio",
+  "pos": "noun",
+  "gloss": "brewery",
+  "advanced": true
+ },
+ {
+  "rank": 100065,
+  "lemma": "borraccia",
+  "pos": "noun",
+  "gloss": "water bottle, canteen (for cyclists, soldiers etc.)",
+  "advanced": true
+ },
+ {
+  "rank": 100066,
+  "lemma": "kiwi",
+  "pos": "noun",
+  "gloss": "kiwifruit; kiwi",
+  "advanced": true
+ },
+ {
+  "rank": 100067,
+  "lemma": "zozza",
+  "pos": "noun",
+  "gloss": "an alcoholic drink made from a mixture of cheap liquors; a watery, tasteless soup",
+  "advanced": true
+ },
+ {
+  "rank": 100068,
+  "lemma": "toma",
+  "pos": "noun",
+  "gloss": "toma",
+  "advanced": true
+ },
+ {
+  "rank": 100069,
+  "lemma": "cuccetta",
+  "pos": "noun",
+  "gloss": "berth, bunk; couchette, sleeping berth",
+  "advanced": true
+ },
+ {
+  "rank": 100070,
+  "lemma": "saponetta",
+  "pos": "noun",
+  "gloss": "soap bar, bar of soap",
+  "advanced": true
+ },
+ {
+  "rank": 100071,
+  "lemma": "incudine",
+  "pos": "noun",
+  "gloss": "anvil; anvil, incus",
+  "advanced": true
+ },
+ {
+  "rank": 100072,
+  "lemma": "cappa",
+  "pos": "noun",
+  "gloss": "sleeveless coat; cloak; cowl, hood",
+  "advanced": true
+ },
+ {
+  "rank": 100073,
+  "lemma": "zucchina",
+  "pos": "noun",
+  "gloss": "courgette (British), zucchini (US)",
+  "advanced": true
+ },
+ {
+  "rank": 100074,
+  "lemma": "saletta",
+  "pos": "noun",
+  "gloss": "saloon (small public room; officer's dining room on a ship)",
+  "advanced": true
+ },
+ {
+  "rank": 100075,
+  "lemma": "polenta",
+  "pos": "noun",
+  "gloss": "polenta",
+  "advanced": true
+ },
+ {
+  "rank": 100076,
+  "lemma": "garbo",
+  "pos": "noun",
+  "gloss": "politeness, gentleness, tact, grace; graceful form",
+  "advanced": true
+ },
+ {
+  "rank": 100077,
+  "lemma": "maki",
+  "pos": "noun",
+  "gloss": "black lemur (Eulemur macaco); mongoose lemur (Lemur mongoz)",
+  "advanced": true
+ },
+ {
+  "rank": 100078,
+  "lemma": "basilico",
+  "pos": "noun",
+  "gloss": "basil (Ocimum basilicum) (herb)",
+  "advanced": true
+ },
+ {
+  "rank": 100079,
+  "lemma": "maltempo",
+  "pos": "noun",
+  "gloss": "bad weather; unweather",
+  "advanced": true
+ },
+ {
+  "rank": 100080,
+  "lemma": "porro",
+  "pos": "noun",
+  "gloss": "leek; wart",
+  "advanced": true
+ },
+ {
+  "rank": 100081,
+  "lemma": "chiatta",
+  "pos": "noun",
+  "gloss": "barge, lighter",
+  "advanced": true
+ },
+ {
+  "rank": 100082,
+  "lemma": "puf",
+  "pos": "noun",
+  "gloss": "beanbag; pouf (low cushioned seat with no back;padded footstool)",
+  "advanced": true
+ },
+ {
+  "rank": 100083,
+  "lemma": "diadema",
+  "pos": "noun",
+  "gloss": "diadem; tiara",
+  "advanced": true
+ },
+ {
+  "rank": 100084,
+  "lemma": "compensazione",
+  "pos": "noun",
+  "gloss": "compensation; clearing",
+  "advanced": true
+ },
+ {
+  "rank": 100085,
+  "lemma": "piccone",
+  "pos": "noun",
+  "gloss": "pickaxe / pickax, pick",
+  "advanced": true
+ },
+ {
+  "rank": 100086,
+  "lemma": "scalpello",
+  "pos": "noun",
+  "gloss": "chisel; scalpel",
+  "advanced": true
+ },
+ {
+  "rank": 100087,
+  "lemma": "versante",
+  "pos": "noun",
+  "gloss": "face, side of a mountain or mountain range; person who makes a deposit",
+  "advanced": true
+ },
+ {
+  "rank": 100088,
+  "lemma": "caschetto",
+  "pos": "noun",
+  "gloss": "a form of protective headgear used in alpinism; bob haircut, shingled hair",
+  "advanced": true
+ },
+ {
+  "rank": 100089,
+  "lemma": "friggitrice",
+  "pos": "noun",
+  "gloss": "deep fryer",
+  "advanced": true
+ },
+ {
+  "rank": 100090,
+  "lemma": "sottoveste",
+  "pos": "noun",
+  "gloss": "petticoat, slip",
+  "advanced": true
+ },
+ {
+  "rank": 100091,
+  "lemma": "rostro",
+  "pos": "noun",
+  "gloss": "rostrum; ram, beak",
+  "advanced": true
+ },
+ {
+  "rank": 100092,
+  "lemma": "trottola",
+  "pos": "noun",
+  "gloss": "spinning top; a type of pasta supposedly in the shape of a top",
+  "advanced": true
+ },
+ {
+  "rank": 100093,
+  "lemma": "cotoletta",
+  "pos": "noun",
+  "gloss": "cutlet or chop (of meat); steak (of fish such as tuna)",
+  "advanced": true
+ },
+ {
+  "rank": 100094,
+  "lemma": "foschia",
+  "pos": "noun",
+  "gloss": "mist, fog",
+  "advanced": true
+ },
+ {
+  "rank": 100095,
+  "lemma": "maggiolino",
+  "pos": "noun",
+  "gloss": "cockchafer (insect); beetle (VW car)",
+  "advanced": true
+ },
+ {
+  "rank": 100096,
+  "lemma": "forcone",
+  "pos": "noun",
+  "gloss": "pitchfork, fork",
+  "advanced": true
+ },
+ {
+  "rank": 100097,
+  "lemma": "grandine",
+  "pos": "noun",
+  "gloss": "hail",
+  "example": "chicco di grandine",
+  "advanced": true
+ },
+ {
+  "rank": 100098,
+  "lemma": "ricotta",
+  "pos": "noun",
+  "gloss": "ricotta (Italian whey cheese)",
+  "advanced": true
+ },
+ {
+  "rank": 100099,
+  "lemma": "sospensorio",
+  "pos": "noun",
+  "gloss": "jockstrap; athletic supporter",
+  "advanced": true
+ },
+ {
+  "rank": 100100,
+  "lemma": "aratro",
+  "pos": "noun",
+  "gloss": "plough",
+  "advanced": true
+ },
+ {
+  "rank": 100101,
+  "lemma": "turbina",
+  "pos": "noun",
+  "gloss": "turbine",
+  "advanced": true
+ },
+ {
+  "rank": 100102,
+  "lemma": "spatola",
+  "pos": "noun",
+  "gloss": "spatula, paddle; palette knife",
+  "advanced": true
+ },
+ {
+  "rank": 100103,
+  "lemma": "barchetta",
+  "pos": "noun",
+  "gloss": "little boat; toy boat",
+  "advanced": true
+ },
+ {
+  "rank": 100104,
+  "lemma": "tripletta",
+  "pos": "noun",
+  "gloss": "three-barreled hunting rifle; three-seated bicycle",
+  "advanced": true
+ },
+ {
+  "rank": 100105,
+  "lemma": "coriandolo",
+  "pos": "noun",
+  "gloss": "coriander (both senses); confetti",
+  "advanced": true
+ },
+ {
+  "rank": 100106,
+  "lemma": "sangria",
+  "pos": "noun",
+  "gloss": "sangria (alcoholic drink)",
+  "advanced": true
+ },
+ {
+  "rank": 100107,
+  "lemma": "fiancata",
+  "pos": "noun",
+  "gloss": "flank, side; broadside",
+  "advanced": true
+ },
+ {
+  "rank": 100108,
+  "lemma": "fanale",
+  "pos": "noun",
+  "gloss": "headlight, light (on a car); lamp (illuminating a street)",
+  "advanced": true
+ },
+ {
+  "rank": 100109,
+  "lemma": "sbandata",
+  "pos": "noun",
+  "gloss": "skid; list",
+  "advanced": true
+ },
+ {
+  "rank": 100110,
+  "lemma": "ravanello",
+  "pos": "noun",
+  "gloss": "radish (Raphanus sativus)",
+  "advanced": true
+ },
+ {
+  "rank": 100111,
+  "lemma": "aderenza",
+  "pos": "noun",
+  "gloss": "adhesion; grip (of car tyres/tires on the road)",
+  "advanced": true
+ },
+ {
+  "rank": 100112,
+  "lemma": "teglia",
+  "pos": "noun",
+  "gloss": "tin, tray or sheet for baking; the quantity of food contained in such tin etc.",
+  "advanced": true
+ },
+ {
+  "rank": 100113,
+  "lemma": "pollame",
+  "pos": "noun",
+  "gloss": "poultry",
+  "advanced": true
+ },
+ {
+  "rank": 100114,
+  "lemma": "spazzaneve",
+  "pos": "noun",
+  "gloss": "snow plough (British), snow plow (US)",
+  "advanced": true
+ },
+ {
+  "rank": 100115,
+  "lemma": "parchimetro",
+  "pos": "noun",
+  "gloss": "parking meter",
+  "advanced": true
+ },
+ {
+  "rank": 100116,
+  "lemma": "portacenere",
+  "pos": "noun",
+  "gloss": "ashtray",
+  "advanced": true
+ },
+ {
+  "rank": 100117,
+  "lemma": "filone",
+  "pos": "noun",
+  "gloss": "seam, lode (thin stratum of coal or mineral); thalweg",
+  "advanced": true
+ },
+ {
+  "rank": 100118,
+  "lemma": "federa",
+  "pos": "noun",
+  "gloss": "pillowcase",
+  "advanced": true
+ },
+ {
+  "rank": 100119,
+  "lemma": "attizzatoio",
+  "pos": "noun",
+  "gloss": "poker (for a fire)",
+  "advanced": true
+ },
+ {
+  "rank": 100120,
+  "lemma": "affettato",
+  "pos": "noun",
+  "gloss": "sliced meat such as salami; deli meats",
+  "advanced": true
+ },
+ {
+  "rank": 100121,
+  "lemma": "frac",
+  "pos": "noun",
+  "gloss": "morning dress, tailcoat, white tie and tails",
+  "advanced": true
+ },
+ {
+  "rank": 100122,
+  "lemma": "salvavita",
+  "pos": "noun",
+  "gloss": "synonym of salvagente",
+  "advanced": true
+ },
+ {
+  "rank": 100123,
+  "lemma": "cartiera",
+  "pos": "noun",
+  "gloss": "a paper mill, a paper factory",
+  "advanced": true
+ },
+ {
+  "rank": 100124,
+  "lemma": "albicocca",
+  "pos": "noun",
+  "gloss": "apricot (fruit); apricot (colour/color)",
+  "advanced": true
+ },
+ {
+  "rank": 100125,
+  "lemma": "accosto",
+  "pos": "noun",
+  "gloss": "berthing, anchoring",
+  "advanced": true
+ },
+ {
+  "rank": 100126,
+  "lemma": "salopette",
+  "pos": "noun",
+  "gloss": "overalls (loose fitting pair of pants with a bib)",
+  "advanced": true
+ },
+ {
+  "rank": 100127,
+  "lemma": "zafferano",
+  "pos": "noun",
+  "gloss": "saffron; lesser black-backed gull (Larus fuscus)",
+  "advanced": true
+ },
+ {
+  "rank": 100128,
+  "lemma": "marmitta",
+  "pos": "noun",
+  "gloss": "cooking pot, stockpot; silencer (British), muffler (US)",
+  "advanced": true
+ },
+ {
+  "rank": 100129,
+  "lemma": "copricapo",
+  "pos": "noun",
+  "gloss": "headgear, head covering",
+  "advanced": true
+ },
+ {
+  "rank": 100130,
+  "lemma": "bolide",
+  "pos": "noun",
+  "gloss": "meteor; racing car/race car",
+  "advanced": true
+ },
+ {
+  "rank": 100131,
+  "lemma": "mestolo",
+  "pos": "noun",
+  "gloss": "ladle, dipper, scoop",
+  "advanced": true
+ },
+ {
+  "rank": 100132,
+  "lemma": "spillatrice",
+  "pos": "noun",
+  "gloss": "stapler (device which binds together paper); synonym of spillatore (“keg tap”)",
+  "advanced": true
+ },
+ {
+  "rank": 100133,
+  "lemma": "cicala",
+  "pos": "noun",
+  "gloss": "cicada; the ring at the top of an anchor to which the chain is attached",
+  "advanced": true
+ },
+ {
+  "rank": 100134,
+  "lemma": "punteruolo",
+  "pos": "noun",
+  "gloss": "awl, bradawl, punch; weevil",
+  "advanced": true
+ },
+ {
+  "rank": 100135,
+  "lemma": "montalbano",
+  "pos": "noun",
+  "gloss": "a red wine from the area of Florence and Pistoia in Tuscany",
+  "advanced": true
+ },
+ {
+  "rank": 100136,
+  "lemma": "rada",
+  "pos": "noun",
+  "gloss": "roadstead",
+  "advanced": true
+ },
+ {
+  "rank": 100137,
+  "lemma": "nostromo",
+  "pos": "noun",
+  "gloss": "petty officer; boatswain",
+  "advanced": true
+ },
+ {
+  "rank": 100138,
+  "lemma": "trench",
+  "pos": "noun",
+  "gloss": "trench coat",
+  "advanced": true
+ },
+ {
+  "rank": 100139,
+  "lemma": "gorgonzola",
+  "pos": "noun",
+  "gloss": "gorgonzola cheese",
+  "advanced": true
+ },
+ {
+  "rank": 100140,
+  "lemma": "sashimi",
+  "pos": "noun",
+  "gloss": "sashimi (dish consisting of thin slices or pieces of raw fish or (more rarely) meat)",
+  "advanced": true
+ },
+ {
+  "rank": 100141,
+  "lemma": "schienale",
+  "pos": "noun",
+  "gloss": "back, backrest (of a seat); saddle (of meat)",
+  "advanced": true
+ },
+ {
+  "rank": 100142,
+  "lemma": "astuccio",
+  "pos": "noun",
+  "gloss": "case (box), carton",
+  "advanced": true
+ },
+ {
+  "rank": 100143,
+  "lemma": "parato",
+  "pos": "noun",
+  "gloss": "decorative drape or curtain; fabric wall covering",
+  "advanced": true
+ },
+ {
+  "rank": 100144,
+  "lemma": "sofà",
+  "pos": "noun",
+  "gloss": "sofa, chesterfield",
+  "advanced": true
+ },
+ {
+  "rank": 100145,
+  "lemma": "cassettone",
+  "pos": "noun",
+  "gloss": "chest of drawers, bureau, buro; coffer, caisson",
+  "advanced": true
+ },
+ {
+  "rank": 100146,
+  "lemma": "piumino",
+  "pos": "noun",
+  "gloss": "down (soft, fluffy feathers); eiderdown (bed covering)",
+  "advanced": true
+ },
+ {
+  "rank": 100147,
+  "lemma": "comò",
+  "pos": "noun",
+  "gloss": "chest of drawers, bureau, buro",
+  "advanced": true
+ },
+ {
+  "rank": 100148,
+  "lemma": "cavolfiore",
+  "pos": "noun",
+  "gloss": "cauliflower",
+  "advanced": true
+ },
+ {
+  "rank": 100149,
+  "lemma": "origano",
+  "pos": "noun",
+  "gloss": "oregano, specifically:",
+  "advanced": true
+ },
+ {
+  "rank": 100150,
+  "lemma": "lesso",
+  "pos": "noun",
+  "gloss": "boiled meat; a dish consisting of boiled meat",
+  "advanced": true
+ }
+]
