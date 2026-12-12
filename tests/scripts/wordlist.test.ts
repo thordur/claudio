@@ -16,7 +16,7 @@ const KAIKKI = [
   e({ word: "Roma", pos: "name", senses: [sense("Rome")] }),
   e({ word: "caffè", pos: "noun", senses: [sense("coffee")] }),
   e({ word: "casa", pos: "noun", senses: [sense("house", { topics: ["household"] })] }),
-  e({ word: "lavatrice", pos: "noun", senses: [sense("washing machine", { categories: [{ name: "it:Household appliances" }] })] }),
+  e({ word: "lavatrice", pos: "noun", senses: [sense("washing machine", { categories: [{ name: "Household appliances" }] })] }),
   e({ word: "frigorifero", pos: "noun", senses: [sense("refrigerator", { topics: ["household"] })] }),
   e({ word: "treno", pos: "noun", senses: [sense("train", { topics: ["transport"] })] }),
   e({ word: "bello", pos: "adj", senses: [sense("beautiful")] }),
@@ -32,7 +32,7 @@ const KAIKKI = [
 const TRAPS = [
   e({ word: "lavorare", pos: "verb", senses: [sense("to work")] }),
   e({ word: "lavoro", pos: "verb", senses: [formOf("lavorare")] }),
-  e({ word: "lavoro", pos: "noun", senses: [sense("work, job")] }),
+  e({ word: "lavoro", pos: "noun", senses: [sense("work"), sense("job")] }),
   e({ word: "l", pos: "character", senses: [sense("The letter L")] }),
   e({ word: "kg", pos: "abbrev", senses: [sense("kilogram")] }),
   e({ word: "perchè", pos: "conj", senses: [{ glosses: ["Misspelling of perché."], alt_of: [{ word: "perché" }], tags: ["misspelling"] }] }),
@@ -76,9 +76,9 @@ describe("buildWordList", () => {
 });
 
 describe("buildWordList on real-data traps", () => {
-  it("keeps a noun that is also a verb form, and still reaches the verb through its infinitive", async () => {
+  it("keeps an everyday noun that is also a verb form, right after its verb", async () => {
     const lemmas = (await buildWordList(trapLines(), ["lavoro 9", "lavorare 8"])).map((w) => w.lemma);
-    expect(lemmas).toEqual(["lavoro", "lavorare"]);
+    expect(lemmas).toEqual(["lavorare", "lavoro"]);
   });
 
   it("skips letters, abbreviations and misspellings", async () => {
@@ -97,6 +97,21 @@ describe("pickAdvancedWords", () => {
 });
 
 describe("extractSayings", () => {
+  it("leaves out initialisms, ellipses and alternative spellings (seen in the first real build)", async () => {
+    async function* junk() {
+      for (const l of [
+        e({ word: "RIP", pos: "phrase", senses: [sense("initialism of riposi in pace; RIP")] }),
+        e({ word: "TVB", pos: "phrase", senses: [sense("abbreviation of ti voglio bene", { tags: ["abbreviation", "alt-of"] })] }),
+        e({ word: "sto", pos: "phrase", senses: [sense("ellipsis of sto bene (“I'm fine”)")] }),
+        e({ word: "e pur si muove", pos: "phrase", senses: [sense("alternative spelling of eppur si muove")] }),
+        e({ word: "di notte tutti i gatti sono grigi", pos: "proverb", senses: [sense("alternative form of di notte tutti i gatti sono bigi")] }),
+        e({ word: "lupus in fabula", pos: "phrase", categories: [{ name: "Italian unadapted borrowings from Latin" }], senses: [sense("speak of the devil")] }),
+        e({ word: "grazie mille", pos: "phrase", senses: [sense("thank you very much")] }),
+      ]) yield l;
+    }
+    expect((await extractSayings(junk())).map((s) => s.italian)).toEqual(["grazie mille"]);
+  });
+
   it("keeps phrases and proverbs with meaning and literal sense", async () => {
     const sayings = await extractSayings(lines());
     expect(sayings).toEqual([

@@ -1,5 +1,6 @@
 /**
- * Writes a slim copy of the kaikki dump: only entries whose word is in the frequency list,
+ * Writes a slim copy of the kaikki dump: only entries whose word is in the frequency list (plus
+ * phrases and proverbs, for the sayings),
  * and only the fields the word-list builder reads. Lets the parser be developed offline.
  * Run: npx tsx scripts/kaikki-subset.ts data/kaikki-italian.jsonl data/it_50k.txt data/kaikki-subset.jsonl
  */
@@ -21,7 +22,8 @@ async function main() {
     if (!line.trim()) continue;
     let e: any;
     try { e = JSON.parse(line); } catch { continue; }
-    if (!e.word || !words.has(String(e.word).toLowerCase())) continue;
+    const isSaying = e.pos === "phrase" || e.pos === "proverb";
+    if (!e.word || (!isSaying && !words.has(String(e.word).toLowerCase()))) continue;
     w.write(JSON.stringify({
       word: e.word, pos: e.pos, lang_code: e.lang_code, literal_meaning: e.literal_meaning,
       topics: e.topics, categories: e.categories, senses: (e.senses ?? []).map(keepSense),
