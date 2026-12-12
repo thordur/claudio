@@ -1,6 +1,6 @@
 name: Lesson top-up
 # Every Monday 03:00 UTC (and by hand): write and check lessons so ~30 are ready
-# ahead of the furthest learner. Uses the prod database.
+# ahead of the furthest learner. Uses the hosted database.
 #
 # No Anthropic API key is stored: the job signs in with Workload Identity Federation
 # (GitHub's OIDC token, exchanged by the Anthropic SDK). Setup: docs/deploy.md §3.

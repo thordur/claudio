@@ -4,14 +4,9 @@ Claudio is a remote MCP server (Next.js on Vercel + Supabase). There is no UI: y
 
 ## Run it locally
 
-1. Open the repo in the dev container (VS Code: "Reopen in Container", or GitHub Codespaces). It has Node 22, Docker and the Supabase CLI.
-2. Start a local database: `supabase start`. Copy the printed API URL and `service_role` key into `.env` (see `.env.example`).
-3. Apply the schema and load content: `supabase db reset`, then `npx tsx scripts/seed.ts`.
-4. Add yourself as a learner: `npx tsx scripts/learner.ts add <name>`. It prints your private link.
-5. Run the server: `npm run dev`.
-6. Try the tools: `npx @modelcontextprotocol/inspector`, transport "Streamable HTTP", URL `http://localhost:3000/u/<token>/mcp`.
+Follow [Run it locally](README.md#run-it-locally) in the README.
 
-To try it from a phone or in Claude voice mode, push a branch: Vercel builds a preview URL that uses the `dev` database.
+There is no hosted development database. Branch previews on Vercel have no database, so to try a change from a phone or in Claude voice mode, merge it and use the live server.
 
 ## Tests
 
