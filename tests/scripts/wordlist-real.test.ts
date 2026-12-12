@@ -35,7 +35,8 @@ describe("buildWordList on real kaikki entries", () => {
   it("glosses both everyday readings of bene, and gente is a noun", async () => {
     const words = await buildWordList(real(), ["bene 9", "gente 8"]);
     expect(words[0].lemma).toBe("bene");
-    expect(words[0].gloss).toContain("adv: well");
+    expect(words[0]).toMatchObject({ pos: "adv" });
+    expect(words[0].gloss).toMatch(/^well/);
     expect(words[1]).toMatchObject({ lemma: "gente", pos: "noun" });
   });
 
@@ -57,6 +58,17 @@ describe("buildWordList on real kaikki entries", () => {
 
   it("picks the common verb for a form of two verbs (volto → voltare, not volgere)", async () => {
     expect(await lemmasFor(["volto", "voltare"])).toEqual(["voltare", "volto"]);
+  });
+
+  it("prefers the everyday reading: essere and avere are verbs, io is 'I', not 'ego'", async () => {
+    const words = await buildWordList(real(), ["essere 9", "avere 8", "io 7"]);
+    expect(words.map((w) => [w.lemma, w.pos])).toEqual([["essere", "verb"], ["avere", "verb"], ["io", "pron"]]);
+  });
+
+  it("skips musical notes: mi and la are pronouns or articles", async () => {
+    const words = await buildWordList(real(), ["mi 9", "la 8"]);
+    expect(words.map((w) => [w.lemma, w.pos])).toEqual([["mi", "pron"], ["la", "article"]]);
+    expect(words.map((w) => w.gloss).join(" ")).not.toContain("note");
   });
 
   it("maps a contraction to its preposition, not to a rare plant name", async () => {

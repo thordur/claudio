@@ -1,0 +1,1802 @@
+[
+ {
+  "id": 1,
+  "italian": "al dente",
+  "literal": "",
+  "meaning": "Firm to the bite, cooked just right."
+ },
+ {
+  "id": 2,
+  "italian": "che sarà, sarà",
+  "literal": "",
+  "meaning": "che sara sara; whatever happens, happens"
+ },
+ {
+  "id": 3,
+  "italian": "nota bene",
+  "literal": "",
+  "meaning": "nota bene (used to add an aside or warning to a text)"
+ },
+ {
+  "id": 4,
+  "italian": "Roma non fu fatta in un giorno",
+  "literal": "",
+  "meaning": "Rome wasn't built in a day"
+ },
+ {
+  "id": 5,
+  "italian": "non lo so",
+  "literal": "",
+  "meaning": "I don't know"
+ },
+ {
+  "id": 6,
+  "italian": "Kyrie eleison",
+  "literal": "",
+  "meaning": "o Lord, have mercy! (upon us)"
+ },
+ {
+  "id": 7,
+  "italian": "noblesse oblige",
+  "literal": "",
+  "meaning": "noble or more generally high-ranked people have honourable/honorable obligations towards lower-ranked or less fortunate ones, and should behave nobly towards them"
+ },
+ {
+  "id": 8,
+  "italian": "per non dimenticare",
+  "literal": "",
+  "meaning": "\"do not forget\""
+ },
+ {
+  "id": 9,
+  "italian": "felice anno nuovo",
+  "literal": "",
+  "meaning": "Happy New Year"
+ },
+ {
+  "id": 10,
+  "italian": "buon Natale",
+  "literal": "",
+  "meaning": "merry Christmas!"
+ },
+ {
+  "id": 11,
+  "italian": "ti voglio bene",
+  "literal": "",
+  "meaning": "I love you (affirmation of affection or deep caring, non romantic, to a friend, a lover, or a family member)"
+ },
+ {
+  "id": 12,
+  "italian": "chi cerca trova",
+  "literal": "",
+  "meaning": "he who seeks shall find"
+ },
+ {
+  "id": 13,
+  "italian": "buona Pasqua",
+  "literal": "",
+  "meaning": "happy Easter"
+ },
+ {
+  "id": 14,
+  "italian": "se Dio vuole",
+  "literal": "",
+  "meaning": "God willing, please God, Deo volente"
+ },
+ {
+  "id": 15,
+  "italian": "grazie mille",
+  "literal": "",
+  "meaning": "thank you very much, thanks a lot"
+ },
+ {
+  "id": 16,
+  "italian": "ci penso io",
+  "literal": "",
+  "meaning": "I'll deal with it, I'll handle it"
+ },
+ {
+  "id": 17,
+  "italian": "come stai",
+  "literal": "",
+  "meaning": "how are you, how are you getting along"
+ },
+ {
+  "id": 18,
+  "italian": "come sta",
+  "literal": "",
+  "meaning": "how are you"
+ },
+ {
+  "id": 19,
+  "italian": "da dove vieni",
+  "literal": "",
+  "meaning": "where are you from?"
+ },
+ {
+  "id": 20,
+  "italian": "da dove viene",
+  "literal": "",
+  "meaning": "where are you from?"
+ },
+ {
+  "id": 21,
+  "italian": "parli inglese",
+  "literal": "",
+  "meaning": "do you speak English?"
+ },
+ {
+  "id": 22,
+  "italian": "parla inglese",
+  "literal": "",
+  "meaning": "do you speak English?"
+ },
+ {
+  "id": 23,
+  "italian": "lupus in fabula",
+  "literal": "",
+  "meaning": "speak of the devil"
+ },
+ {
+  "id": 24,
+  "italian": "non capisco",
+  "literal": "",
+  "meaning": "I don't understand"
+ },
+ {
+  "id": 25,
+  "italian": "quando il gatto non c'è, i topi ballano",
+  "literal": "",
+  "meaning": "when the cat's away the mice will play"
+ },
+ {
+  "id": 26,
+  "italian": "non dire gatto se non ce l'hai nel sacco",
+  "literal": "",
+  "meaning": "don't count your chickens before they're hatched"
+ },
+ {
+  "id": 27,
+  "italian": "non vendere la pelle dell'orso prima di averlo ucciso",
+  "literal": "",
+  "meaning": "don't count your chickens before they're hatched"
+ },
+ {
+  "id": 28,
+  "italian": "di notte tutti i gatti sono bigi",
+  "literal": "",
+  "meaning": "all cats are grey in the dark"
+ },
+ {
+  "id": 29,
+  "italian": "il gatto ti ha mangiato la lingua",
+  "literal": "",
+  "meaning": "cat got your tongue?"
+ },
+ {
+  "id": 30,
+  "italian": "la gatta frettolosa fece i gattini ciechi",
+  "literal": "",
+  "meaning": "more haste, less speed; haste makes waste"
+ },
+ {
+  "id": 31,
+  "italian": "non c'è trippa per gatti",
+  "literal": "",
+  "meaning": "there are few or no resources at someone's disposal"
+ },
+ {
+  "id": 32,
+  "italian": "tanto va la gatta al lardo, che ci lascia lo zampino",
+  "literal": "",
+  "meaning": "you won't get away with something for ever; at some point you will leave a clue and be found out"
+ },
+ {
+  "id": 33,
+  "italian": "il lupo perde il pelo ma non il vizio",
+  "literal": "",
+  "meaning": "the wolf may lose his teeth but never his nature; a leopard cannot change its spots; the fox may grow grey but never good"
+ },
+ {
+  "id": 34,
+  "italian": "l'erba del vicino è sempre più verde",
+  "literal": "",
+  "meaning": "the grass is always greener on the other side (the others' circumstances seem more desirable)"
+ },
+ {
+  "id": 35,
+  "italian": "buon Natale e felice anno nuovo",
+  "literal": "",
+  "meaning": "Merry Christmas and a Happy New Year!"
+ },
+ {
+  "id": 36,
+  "italian": "captatio benevolentiae",
+  "literal": "",
+  "meaning": "used rhetorically to seek to win someone's sympathy or support by showing respect"
+ },
+ {
+  "id": 37,
+  "italian": "come ti chiami",
+  "literal": "",
+  "meaning": "What is your name? (Lit: What do you call yourself?)"
+ },
+ {
+  "id": 38,
+  "italian": "mi chiamo",
+  "literal": "",
+  "meaning": "my name is..."
+ },
+ {
+  "id": 39,
+  "italian": "ti voglio tanto bene",
+  "literal": "",
+  "meaning": "I love you very much (affirmation of affection or deep caring, to a friend or a family member)"
+ },
+ {
+  "id": 40,
+  "italian": "l'abito non fa il monaco",
+  "literal": "",
+  "meaning": "you can't judge a book by its cover; clothes don't make the man, the cowl does not make the monk"
+ },
+ {
+  "id": 41,
+  "italian": "che ora è",
+  "literal": "",
+  "meaning": "what time is it?"
+ },
+ {
+  "id": 42,
+  "italian": "che ore sono",
+  "literal": "",
+  "meaning": "what time is it?"
+ },
+ {
+  "id": 43,
+  "italian": "eppur si muove",
+  "literal": "",
+  "meaning": "\"And yet it moves\": the words allegedly uttered by Galileo Galilei after being forced to recant heliocentrism."
+ },
+ {
+  "id": 44,
+  "italian": "mi manchi",
+  "literal": "",
+  "meaning": "I miss you"
+ },
+ {
+  "id": 45,
+  "italian": "sto bene, grazie",
+  "literal": "",
+  "meaning": "I'm fine, thank you"
+ },
+ {
+  "id": 46,
+  "italian": "buon pomeriggio",
+  "literal": "",
+  "meaning": "good afternoon"
+ },
+ {
+  "id": 47,
+  "italian": "detto, fatto",
+  "literal": "",
+  "meaning": "no sooner said than done"
+ },
+ {
+  "id": 48,
+  "italian": "uno sì e uno no",
+  "literal": "",
+  "meaning": "every other (every second; each alternate)"
+ },
+ {
+  "id": 49,
+  "italian": "una sì e una no",
+  "literal": "",
+  "meaning": "every other (every second; each alternate)"
+ },
+ {
+  "id": 50,
+  "italian": "c'era una volta",
+  "literal": "",
+  "meaning": "once upon a time"
+ },
+ {
+  "id": 51,
+  "italian": "chi dorme non piglia pesci",
+  "literal": "",
+  "meaning": "the early bird catches the worm"
+ },
+ {
+  "id": 52,
+  "italian": "aiutati che Dio t'aiuta",
+  "literal": "",
+  "meaning": "God helps those who help themselves"
+ },
+ {
+  "id": 53,
+  "italian": "a caval donato non si guarda in bocca",
+  "literal": "",
+  "meaning": "don't look a gift horse in the mouth"
+ },
+ {
+  "id": 54,
+  "italian": "dare spettacolo di sé",
+  "literal": "",
+  "meaning": "make a spectacle of oneself"
+ },
+ {
+  "id": 55,
+  "italian": "vedi infra",
+  "literal": "",
+  "meaning": "see below"
+ },
+ {
+  "id": 56,
+  "italian": "igne migne magna mo",
+  "literal": "",
+  "meaning": "eeny, meeny, miny, moe"
+ },
+ {
+  "id": 57,
+  "italian": "tanto per cambiare",
+  "literal": "",
+  "meaning": "just for a change; as usual; surprise surprise"
+ },
+ {
+  "id": 58,
+  "italian": "non c'è di che",
+  "literal": "",
+  "meaning": "don't mention it, no problem, not at all (conventional reply to an expression of gratitude)"
+ },
+ {
+  "id": 59,
+  "italian": "scusate il francesismo",
+  "literal": "",
+  "meaning": "pardon my French"
+ },
+ {
+  "id": 60,
+  "italian": "meglio un uovo oggi che una gallina domani",
+  "literal": "",
+  "meaning": "a bird in the hand is worth two in the bush; better an egg today than a hen tomorrow"
+ },
+ {
+  "id": 61,
+  "italian": "chi semina vento raccoglie tempesta",
+  "literal": "",
+  "meaning": "sow the wind, reap the whirlwind"
+ },
+ {
+  "id": 62,
+  "italian": "la vendetta è un piatto che va servito freddo",
+  "literal": "",
+  "meaning": "revenge is a dish best served cold"
+ },
+ {
+  "id": 63,
+  "italian": "mal comune mezzo gaudio",
+  "literal": "",
+  "meaning": "a trouble shared is a trouble halved"
+ },
+ {
+  "id": 64,
+  "italian": "pan per focaccia",
+  "literal": "",
+  "meaning": "tit for tat (idiomatic) equivalent retribution, an eye for an eye, returning exactly what you get"
+ },
+ {
+  "id": 65,
+  "italian": "occhio per occhio",
+  "literal": "",
+  "meaning": "an eye for an eye (idiomatic) equivalent retribution, tit for tat, returning exactly what you get"
+ },
+ {
+  "id": 66,
+  "italian": "ho una domanda",
+  "literal": "",
+  "meaning": "I have a question"
+ },
+ {
+  "id": 67,
+  "italian": "ti amo",
+  "literal": "",
+  "meaning": "I love you (affirmation of romantic feeling)"
+ },
+ {
+  "id": 68,
+  "italian": "come si chiama",
+  "literal": "",
+  "meaning": "what's your name?"
+ },
+ {
+  "id": 69,
+  "italian": "campa cavallo",
+  "literal": "",
+  "meaning": "something, that is eagerly, but hopelessly, anticipated"
+ },
+ {
+  "id": 70,
+  "italian": "se non è vero, è ben trovato",
+  "literal": "",
+  "meaning": "even if it is not true, it is well-conceived; even if it's not true, it's a good story"
+ },
+ {
+  "id": 71,
+  "italian": "pensaci tu",
+  "literal": "",
+  "meaning": "you deal with it; do it yourself"
+ },
+ {
+  "id": 72,
+  "italian": "fuoco a volontà",
+  "literal": "",
+  "meaning": "fire at will!"
+ },
+ {
+  "id": 73,
+  "italian": "più siamo meglio è",
+  "literal": "",
+  "meaning": "the more the merrier"
+ },
+ {
+  "id": 74,
+  "italian": "così sia",
+  "literal": "",
+  "meaning": "so be it"
+ },
+ {
+  "id": 75,
+  "italian": "due teste sono meglio di una",
+  "literal": "",
+  "meaning": "two heads are better than one"
+ },
+ {
+  "id": 76,
+  "italian": "meglio tardi che mai",
+  "literal": "",
+  "meaning": "better late than never"
+ },
+ {
+  "id": 77,
+  "italian": "non dire né ai né bai",
+  "literal": "",
+  "meaning": "don't say a word"
+ },
+ {
+  "id": 78,
+  "italian": "è un piacere",
+  "literal": "",
+  "meaning": "it's a pleasure"
+ },
+ {
+  "id": 79,
+  "italian": "non c'è che dire",
+  "literal": "",
+  "meaning": "without a doubt"
+ },
+ {
+  "id": 80,
+  "italian": "uomo avvisato, mezzo salvato",
+  "literal": "",
+  "meaning": "forewarned is forearmed"
+ },
+ {
+  "id": 81,
+  "italian": "ogni promessa è debito",
+  "literal": "",
+  "meaning": "promise is debt"
+ },
+ {
+  "id": 82,
+  "italian": "dare a Cesare quel che è di Cesare",
+  "literal": "",
+  "meaning": "to give credit where credit's due"
+ },
+ {
+  "id": 83,
+  "italian": "va da sé",
+  "literal": "",
+  "meaning": "it goes without saying (that...)"
+ },
+ {
+  "id": 84,
+  "italian": "crepi il lupo",
+  "literal": "",
+  "meaning": "response to the phrase in bocca al lupo!."
+ },
+ {
+  "id": 85,
+  "italian": "riposi in pace",
+  "literal": "",
+  "meaning": "may he/she rest in peace"
+ },
+ {
+  "id": 86,
+  "italian": "ci corre quanto dal cielo alla terra",
+  "literal": "",
+  "meaning": "there is a very great difference (between)"
+ },
+ {
+  "id": 87,
+  "italian": "se non è zuppa è pan bagnato",
+  "literal": "",
+  "meaning": "six of one, half a dozen of the other"
+ },
+ {
+  "id": 88,
+  "italian": "il resto del carlino",
+  "literal": "",
+  "meaning": "all that is implied but not spoken about"
+ },
+ {
+  "id": 89,
+  "italian": "a buon rendere",
+  "literal": "",
+  "meaning": "thank you very much; I owe you one"
+ },
+ {
+  "id": 90,
+  "italian": "il bue che dice cornuto all'asino",
+  "literal": "",
+  "meaning": "pot calling the kettle black; it takes one to know one; I know you are but what am I (said to somebody who accuses someone else of a fault they share)"
+ },
+ {
+  "id": 91,
+  "italian": "e vissero per sempre felici e contenti",
+  "literal": "",
+  "meaning": "and they lived happily ever after"
+ },
+ {
+  "id": 92,
+  "italian": "apriti sesamo",
+  "literal": "",
+  "meaning": "open sesame!"
+ },
+ {
+  "id": 93,
+  "italian": "se la vì",
+  "literal": "",
+  "meaning": "c’est la vie; such is life"
+ },
+ {
+  "id": 94,
+  "italian": "dalla padella alla brace",
+  "literal": "",
+  "meaning": "out of the frying pan, into the fire"
+ },
+ {
+  "id": 95,
+  "italian": "c'è del marcio in Danimarca",
+  "literal": "",
+  "meaning": "something is rotten in the state of Denmark (something is not right)"
+ },
+ {
+  "id": 96,
+  "italian": "e così via",
+  "literal": "",
+  "meaning": "and so on, and so forth"
+ },
+ {
+  "id": 97,
+  "italian": "chi di spada ferisce, di spada perisce",
+  "literal": "",
+  "meaning": "live by the sword, die by the sword (one who uses violence can expect a violent response)"
+ },
+ {
+  "id": 98,
+  "italian": "gli amici si vedono nel momento del bisogno",
+  "literal": "",
+  "meaning": "a friend in need is a friend indeed"
+ },
+ {
+  "id": 99,
+  "italian": "non parlo italiano",
+  "literal": "",
+  "meaning": "I don't speak Italian"
+ },
+ {
+  "id": 100,
+  "italian": "io non parlo italiano",
+  "literal": "",
+  "meaning": "I don't speak Italian"
+ },
+ {
+  "id": 101,
+  "italian": "non parlo inglese",
+  "literal": "",
+  "meaning": "I don't speak English"
+ },
+ {
+  "id": 102,
+  "italian": "io non parlo inglese",
+  "literal": "",
+  "meaning": "I don't speak English"
+ },
+ {
+  "id": 103,
+  "italian": "quando il gioco si fa duro, i duri cominciano a giocare",
+  "literal": "",
+  "meaning": "when the going gets tough, the tough get going"
+ },
+ {
+  "id": 104,
+  "italian": "aiutati che il ciel t'aiuta",
+  "literal": "",
+  "meaning": "God helps those who help themselves"
+ },
+ {
+  "id": 105,
+  "italian": "varie ed eventuali",
+  "literal": "",
+  "meaning": "any other business"
+ },
+ {
+  "id": 106,
+  "italian": "che fine ha fatto",
+  "literal": "",
+  "meaning": "what happened to... (when talking about people you lost touch with)"
+ },
+ {
+  "id": 107,
+  "italian": "tutto è bene quel che finisce bene",
+  "literal": "",
+  "meaning": "all's well that ends well"
+ },
+ {
+  "id": 108,
+  "italian": "in amore e in guerra tutto è lecito",
+  "literal": "",
+  "meaning": "all's fair in love and war"
+ },
+ {
+  "id": 109,
+  "italian": "volere è potere",
+  "literal": "",
+  "meaning": "where there's a will, there's a way"
+ },
+ {
+  "id": 110,
+  "italian": "chi non risica non rosica",
+  "literal": "",
+  "meaning": "nothing ventured, nothing gained; no pain, no gain; faint heart never won fair lady (to achieve a goal, you have to take risks)"
+ },
+ {
+  "id": 111,
+  "italian": "ride bene chi ride ultimo",
+  "literal": "",
+  "meaning": "he who laughs last laughs best"
+ },
+ {
+  "id": 112,
+  "italian": "Paganini non ripete",
+  "literal": "",
+  "meaning": "said when someone is unwilling to repeat what they have already said"
+ },
+ {
+  "id": 113,
+  "italian": "parla come mangi",
+  "literal": "",
+  "meaning": "used to invite someone who uses an excessively cultivated language to speak in a simpler and clearer way; call a spade a spade"
+ },
+ {
+  "id": 114,
+  "italian": "il dado è tratto",
+  "literal": "",
+  "meaning": "the die is cast (the future is determined)"
+ },
+ {
+  "id": 115,
+  "italian": "can che abbaia non morde",
+  "literal": "",
+  "meaning": "barking dogs never bite; barking dogs seldom bite"
+ },
+ {
+  "id": 116,
+  "italian": "mi sa",
+  "literal": "",
+  "meaning": "I guess, I suppose"
+ },
+ {
+  "id": 117,
+  "italian": "vedi Napoli e poi muori",
+  "literal": "",
+  "meaning": "see Naples and die (nothing compares to the beauty of Naples, so you can die after you've seen it)"
+ },
+ {
+  "id": 118,
+  "italian": "il tempo è moneta",
+  "literal": "",
+  "meaning": "time is money"
+ },
+ {
+  "id": 119,
+  "italian": "tutte le strade portano a Roma",
+  "literal": "",
+  "meaning": "all roads lead to Rome (different paths can take to the same goal)"
+ },
+ {
+  "id": 120,
+  "italian": "paese che vai, usanze che trovi",
+  "literal": "",
+  "meaning": "one should not be surprised by how different someone else's culture and traditions might be, and should therefore accept them"
+ },
+ {
+  "id": 121,
+  "italian": "tale padre, tale figlio",
+  "literal": "",
+  "meaning": "like father, like son, chip off the old block (a son will have traits similar to his father)"
+ },
+ {
+  "id": 122,
+  "italian": "una mela al giorno toglie il medico di torno",
+  "literal": "",
+  "meaning": "an apple a day keeps the doctor away (apples are good for your health)"
+ },
+ {
+  "id": 123,
+  "italian": "non di solo pane vive l'uomo",
+  "literal": "",
+  "meaning": "man shall not live by bread alone"
+ },
+ {
+  "id": 124,
+  "italian": "chi ha denti non ha pane e chi ha pane non ha denti",
+  "literal": "",
+  "meaning": "those who need something usually lack it, while those who have it are unable to enjoy it"
+ },
+ {
+  "id": 125,
+  "italian": "ambasciator non porta pena",
+  "literal": "",
+  "meaning": "don't shoot the messenger"
+ },
+ {
+  "id": 126,
+  "italian": "rosso di sera, bel tempo si spera",
+  "literal": "",
+  "meaning": "when the sky is red at sunset, there's a reasonable chance of good weather the following day; red sky at night, sailors' delight"
+ },
+ {
+  "id": 127,
+  "italian": "la mela non cade lontano dall'albero",
+  "literal": "",
+  "meaning": "the apple doesn't fall far from the tree"
+ },
+ {
+  "id": 128,
+  "italian": "non c'è due senza tre",
+  "literal": "",
+  "meaning": "bad things come in threes"
+ },
+ {
+  "id": 129,
+  "italian": "una rondine non fa primavera",
+  "literal": "",
+  "meaning": "one swallow does not a summer make"
+ },
+ {
+  "id": 130,
+  "italian": "secondo me",
+  "literal": "",
+  "meaning": "in my opinion (according to my opinion)"
+ },
+ {
+  "id": 131,
+  "italian": "la lingua batte dove il dente duole",
+  "literal": "",
+  "meaning": "discussion returns insistently on what is most emotionally pressing or important"
+ },
+ {
+  "id": 132,
+  "italian": "penso di sì",
+  "literal": "",
+  "meaning": "I think so"
+ },
+ {
+  "id": 133,
+  "italian": "non tutto il male viene per nuocere",
+  "literal": "",
+  "meaning": "sometimes there's a blessing in disguise or silver lining"
+ },
+ {
+  "id": 134,
+  "italian": "dolce è la vendetta",
+  "literal": "",
+  "meaning": "revenge is sweet"
+ },
+ {
+  "id": 135,
+  "italian": "come stavo dicendo",
+  "literal": "",
+  "meaning": "as I was saying"
+ },
+ {
+  "id": 136,
+  "italian": "stavi dicendo",
+  "literal": "",
+  "meaning": "you were saying?"
+ },
+ {
+  "id": 137,
+  "italian": "zucca vuota fa rumore",
+  "literal": "",
+  "meaning": "empty vessels make the most sound"
+ },
+ {
+  "id": 138,
+  "italian": "strada facendo",
+  "literal": "",
+  "meaning": "on the way"
+ },
+ {
+  "id": 139,
+  "italian": "del senno di poi son piene le fosse",
+  "literal": "",
+  "meaning": "hindsight is 20/20"
+ },
+ {
+  "id": 140,
+  "italian": "se mia nonna avesse le ruote, sarebbe una carriola",
+  "literal": "",
+  "meaning": "if my aunt had balls, she'd be my uncle"
+ },
+ {
+  "id": 141,
+  "italian": "traduttori, traditori",
+  "literal": "",
+  "meaning": "translators are traitors; a text can never be translated without some loss of nuance"
+ },
+ {
+  "id": 142,
+  "italian": "buon anno",
+  "literal": "",
+  "meaning": "happy New Year!"
+ },
+ {
+  "id": 143,
+  "italian": "a lei",
+  "literal": "",
+  "meaning": "same to you (I wish to you what you have just wished to me)"
+ },
+ {
+  "id": 144,
+  "italian": "e buona notte al secchio",
+  "literal": "",
+  "meaning": "and that's that"
+ },
+ {
+  "id": 145,
+  "italian": "parli del diavolo e spuntano le corna",
+  "literal": "",
+  "meaning": "speak of the devil and he appears, speak of the devil"
+ },
+ {
+  "id": 146,
+  "italian": "non è tutto oro quello che luccica",
+  "literal": "",
+  "meaning": "all that glitters is not gold"
+ },
+ {
+  "id": 147,
+  "italian": "il mattino ha l'oro in bocca",
+  "literal": "",
+  "meaning": "the early bird gets the worm"
+ },
+ {
+  "id": 148,
+  "italian": "manco per sogno",
+  "literal": "",
+  "meaning": "in your dreams"
+ },
+ {
+  "id": 149,
+  "italian": "meglio di nulla",
+  "literal": "",
+  "meaning": "better than nothing"
+ },
+ {
+  "id": 150,
+  "italian": "chi prima arriva meglio alloggia",
+  "literal": "",
+  "meaning": "first come, first served"
+ },
+ {
+  "id": 151,
+  "italian": "morto un papa se ne fa un altro",
+  "literal": "",
+  "meaning": "no one is indispensable; there are plenty of fish in the sea"
+ },
+ {
+  "id": 152,
+  "italian": "chi ben comincia è a metà dell'opera",
+  "literal": "",
+  "meaning": "well begun is half done"
+ },
+ {
+  "id": 153,
+  "italian": "Dio li fa e poi li accoppia",
+  "literal": "",
+  "meaning": "birds of a feather flock together"
+ },
+ {
+  "id": 154,
+  "italian": "caschi il mondo",
+  "literal": "",
+  "meaning": "no matter what"
+ },
+ {
+  "id": 155,
+  "italian": "la verità viene sempre a galla",
+  "literal": "",
+  "meaning": "truth will out"
+ },
+ {
+  "id": 156,
+  "italian": "il diavolo si nasconde nei dettagli",
+  "literal": "",
+  "meaning": "devil is in the details"
+ },
+ {
+  "id": 157,
+  "italian": "per apparire bisogna soffrire",
+  "literal": "",
+  "meaning": "no pain, no gain"
+ },
+ {
+  "id": 158,
+  "italian": "lontano dagli occhi, lontano dal cuore",
+  "literal": "",
+  "meaning": "out of sight, out of mind"
+ },
+ {
+  "id": 159,
+  "italian": "occhio non vede, cuore non duole",
+  "literal": "",
+  "meaning": "ignorance is bliss, what you don't know can't hurt you"
+ },
+ {
+  "id": 160,
+  "italian": "l'ignoranza è una benedizione",
+  "literal": "",
+  "meaning": "ignorance is bliss"
+ },
+ {
+  "id": 161,
+  "italian": "un'immagine vale più di mille parole",
+  "literal": "",
+  "meaning": "a picture is worth a thousand words"
+ },
+ {
+  "id": 162,
+  "italian": "l'erba cattiva non muore mai",
+  "literal": "",
+  "meaning": "a bad penny always turns up"
+ },
+ {
+  "id": 163,
+  "italian": "l'occhio del padrone ingrassa il cavallo",
+  "literal": "",
+  "meaning": "a business thrives when the owner keeps his eye on it"
+ },
+ {
+  "id": 164,
+  "italian": "chi si accontenta gode",
+  "literal": "",
+  "meaning": "a contented mind is a perpetual feast"
+ },
+ {
+  "id": 165,
+  "italian": "meglio poco che niente",
+  "literal": "",
+  "meaning": "a little is better than none"
+ },
+ {
+  "id": 166,
+  "italian": "i soldi non crescono sugli alberi",
+  "literal": "",
+  "meaning": "money doesn't grow on trees; there's no such thing as a free lunch"
+ },
+ {
+  "id": 167,
+  "italian": "chi va piano va sano e va lontano",
+  "literal": "",
+  "meaning": "slow and steady wins the race"
+ },
+ {
+  "id": 168,
+  "italian": "come mai da queste parti",
+  "literal": "",
+  "meaning": "what brings you here?"
+ },
+ {
+  "id": 169,
+  "italian": "chi si ferma è perduto",
+  "literal": "",
+  "meaning": "one who hesitates is lost"
+ },
+ {
+  "id": 170,
+  "italian": "ogni lasciata è persa",
+  "literal": "",
+  "meaning": "opportunity seldom knocks twice"
+ },
+ {
+  "id": 171,
+  "italian": "confidenza toglie riverenza",
+  "literal": "",
+  "meaning": "familiarity breeds contempt"
+ },
+ {
+  "id": 172,
+  "italian": "dimmi con chi vai e ti dirò chi sei",
+  "literal": "",
+  "meaning": "a man is known by the company he keeps"
+ },
+ {
+  "id": 173,
+  "italian": "una donna senza un uomo è come un pesce senza bicicletta",
+  "literal": "",
+  "meaning": "a woman without a man is like a fish without a bicycle, a woman needs a man like a fish needs a bicycle"
+ },
+ {
+  "id": 174,
+  "italian": "piacere di conoscerla",
+  "literal": "",
+  "meaning": "how do you do"
+ },
+ {
+  "id": 175,
+  "italian": "la pazienza è la virtù dei forti",
+  "literal": "",
+  "meaning": "good things come to those who wait"
+ },
+ {
+  "id": 176,
+  "italian": "Dio ce la mandi buona",
+  "literal": "",
+  "meaning": "let's hope for the best, let's hope against hope"
+ },
+ {
+  "id": 177,
+  "italian": "più facile a dirsi che a farsi",
+  "literal": "",
+  "meaning": "it's easier said than done"
+ },
+ {
+  "id": 178,
+  "italian": "a buon intenditor poche parole",
+  "literal": "",
+  "meaning": "word to the wise, a nod is as good as a wink"
+ },
+ {
+  "id": 179,
+  "italian": "chi trova un amico trova un tesoro",
+  "literal": "",
+  "meaning": "a good friend is worth his weight in gold"
+ },
+ {
+  "id": 180,
+  "italian": "che Dio mi aiuti",
+  "literal": "",
+  "meaning": "so help me God"
+ },
+ {
+  "id": 181,
+  "italian": "in nome di Dio",
+  "literal": "",
+  "meaning": "in God's name"
+ },
+ {
+  "id": 182,
+  "italian": "dopo di te",
+  "literal": "",
+  "meaning": "after you"
+ },
+ {
+  "id": 183,
+  "italian": "due torti non fanno una ragione",
+  "literal": "",
+  "meaning": "two wrongs don't make a right"
+ },
+ {
+  "id": 184,
+  "italian": "buona giornata",
+  "literal": "",
+  "meaning": "have a nice day"
+ },
+ {
+  "id": 185,
+  "italian": "hai voluto la bicicletta e adesso pedala",
+  "literal": "",
+  "meaning": "make one's bed and lie in it"
+ },
+ {
+  "id": 186,
+  "italian": "raglio d'asino non sale al cielo",
+  "literal": "",
+  "meaning": "sticks and stones may break my bones, but words will never hurt me"
+ },
+ {
+  "id": 187,
+  "italian": "è una parola",
+  "literal": "",
+  "meaning": "it's easier said than done"
+ },
+ {
+  "id": 188,
+  "italian": "quando è troppo è troppo",
+  "literal": "",
+  "meaning": "enough is enough"
+ },
+ {
+  "id": 189,
+  "italian": "tra il dire e il fare c'è di mezzo il mare",
+  "literal": "",
+  "meaning": "saying is one thing, doing is another; easier said than done; there's many a slip twixt cup and lip"
+ },
+ {
+  "id": 190,
+  "italian": "troppi galli nel pollaio",
+  "literal": "",
+  "meaning": "too many cooks spoil the broth"
+ },
+ {
+  "id": 191,
+  "italian": "fa agli altri quel che vorresti fosse fatto a te",
+  "literal": "",
+  "meaning": "do unto others as you would have them do unto you"
+ },
+ {
+  "id": 192,
+  "italian": "fa lo stesso",
+  "literal": "",
+  "meaning": "it doesn't matter"
+ },
+ {
+  "id": 193,
+  "italian": "fai come se fossi a casa tua",
+  "literal": "",
+  "meaning": "make yourself at home"
+ },
+ {
+  "id": 194,
+  "italian": "il bisogno aguzza l'ingegno",
+  "literal": "",
+  "meaning": "necessity is the mother of invention"
+ },
+ {
+  "id": 195,
+  "italian": "il risparmio è il miglior guadagno",
+  "literal": "",
+  "meaning": "waste not, want not"
+ },
+ {
+  "id": 196,
+  "italian": "il sangue non è acqua",
+  "literal": "",
+  "meaning": "blood is thicker than water"
+ },
+ {
+  "id": 197,
+  "italian": "ne uccide più la penna della spada",
+  "literal": "",
+  "meaning": "the pen is mightier than the sword"
+ },
+ {
+  "id": 198,
+  "italian": "non se ne parla",
+  "literal": "",
+  "meaning": "it is not talked about"
+ },
+ {
+  "id": 199,
+  "italian": "non si sa mai",
+  "literal": "",
+  "meaning": "you never know"
+ },
+ {
+  "id": 200,
+  "italian": "chi non fa non falla",
+  "literal": "",
+  "meaning": "to err is human"
+ },
+ {
+  "id": 201,
+  "italian": "dove non batte il sole",
+  "literal": "",
+  "meaning": "where the sun don't shine"
+ },
+ {
+  "id": 202,
+  "italian": "tutto qua",
+  "literal": "",
+  "meaning": "that's all"
+ },
+ {
+  "id": 203,
+  "italian": "e quant'altro",
+  "literal": "",
+  "meaning": "and so on"
+ },
+ {
+  "id": 204,
+  "italian": "costi quel che costi",
+  "literal": "",
+  "meaning": "whatever the cost, whatever it takes, no matter what"
+ },
+ {
+  "id": 205,
+  "italian": "si fa per dire",
+  "literal": "",
+  "meaning": "as a figure of speech"
+ },
+ {
+  "id": 206,
+  "italian": "male che vada",
+  "literal": "",
+  "meaning": "at worst, worst case scenario"
+ },
+ {
+  "id": 207,
+  "italian": "tutti i nodi vengono al pettine",
+  "literal": "",
+  "meaning": "the chickens come home to roost; truth will out"
+ },
+ {
+  "id": 208,
+  "italian": "l'appetito vien mangiando",
+  "literal": "",
+  "meaning": "appetite comes with eating"
+ },
+ {
+  "id": 209,
+  "italian": "non mi dire",
+  "literal": "",
+  "meaning": "you've got to be kidding me; you don't say"
+ },
+ {
+  "id": 210,
+  "italian": "la bellezza di",
+  "literal": "",
+  "meaning": "the entire quantity, duration, sum, etc. of"
+ },
+ {
+  "id": 211,
+  "italian": "come ti pare",
+  "literal": "",
+  "meaning": "as you like; as you please; as you wish"
+ },
+ {
+  "id": 212,
+  "italian": "a chi di dovere",
+  "literal": "",
+  "meaning": "to whom it may concern"
+ },
+ {
+  "id": 213,
+  "italian": "a tutti gli interessati",
+  "literal": "",
+  "meaning": "to whom it may concern"
+ },
+ {
+  "id": 214,
+  "italian": "l'ora è grave",
+  "literal": "",
+  "meaning": "we are at a critical time, the situation is serious"
+ },
+ {
+  "id": 215,
+  "italian": "gallina vecchia fa buon brodo",
+  "literal": "",
+  "meaning": "there's many a good tune played on an old fiddle"
+ },
+ {
+  "id": 216,
+  "italian": "qui casca l'asino",
+  "literal": "",
+  "meaning": "therein lies the rub"
+ },
+ {
+  "id": 217,
+  "italian": "nessuna nuova, buone nuove",
+  "literal": "",
+  "meaning": "if there is no news to speak of, then everything must be going well; no news is good news"
+ },
+ {
+  "id": 218,
+  "italian": "pezzo per pezzo",
+  "literal": "",
+  "meaning": "piece by piece, bit by bit"
+ },
+ {
+  "id": 219,
+  "italian": "detto tra noi",
+  "literal": "",
+  "meaning": "between you and me"
+ },
+ {
+  "id": 220,
+  "italian": "vada come vada",
+  "literal": "",
+  "meaning": "it is what it is, come what may"
+ },
+ {
+  "id": 221,
+  "italian": "sbagliando s'impara",
+  "literal": "",
+  "meaning": "you learn by your mistakes"
+ },
+ {
+  "id": 222,
+  "italian": "buon per te",
+  "literal": "",
+  "meaning": "good for you, lucky you"
+ },
+ {
+  "id": 223,
+  "italian": "mi piaci",
+  "literal": "",
+  "meaning": "I like you"
+ },
+ {
+  "id": 224,
+  "italian": "sono innamorato di te",
+  "literal": "",
+  "meaning": "I'm in love with you"
+ },
+ {
+  "id": 225,
+  "italian": "sono innamorata di te",
+  "literal": "",
+  "meaning": "I'm in love with you"
+ },
+ {
+  "id": 226,
+  "italian": "pane per i propri denti",
+  "literal": "",
+  "meaning": "something that provides a challenge to one; something that tests or exceeds one's abilities"
+ },
+ {
+  "id": 227,
+  "italian": "già che ci sei",
+  "literal": "",
+  "meaning": "while you're at it"
+ },
+ {
+  "id": 228,
+  "italian": "a mali estremi, estremi rimedi",
+  "literal": "",
+  "meaning": "desperate times call for desperate measures"
+ },
+ {
+  "id": 229,
+  "italian": "non faccio per dire",
+  "literal": "",
+  "meaning": "not to brag; I don't mean to toot my own horn"
+ },
+ {
+  "id": 230,
+  "italian": "gli assenti hanno sempre torto",
+  "literal": "",
+  "meaning": "one who is not present, or who does not show up to a situation, is often in the wrong and simply trying to avoid answering for his misdeed"
+ },
+ {
+  "id": 231,
+  "italian": "poco importa",
+  "literal": "",
+  "meaning": "it is not very important; no matter (that, how)"
+ },
+ {
+  "id": 232,
+  "italian": "cercasi personale",
+  "literal": "",
+  "meaning": "help wanted"
+ },
+ {
+  "id": 233,
+  "italian": "si fa presto",
+  "literal": "",
+  "meaning": "it is easy"
+ },
+ {
+  "id": 234,
+  "italian": "patti chiari, amici cari",
+  "literal": "",
+  "meaning": "well-defined agreements avoid possible misunderstandings and argument"
+ },
+ {
+  "id": 235,
+  "italian": "a chi lo dici",
+  "literal": "",
+  "meaning": "tell me about it!"
+ },
+ {
+  "id": 236,
+  "italian": "che c'è",
+  "literal": "",
+  "meaning": "what's the matter?"
+ },
+ {
+  "id": 237,
+  "italian": "chi vivrà vedrà",
+  "literal": "",
+  "meaning": "time will tell"
+ },
+ {
+  "id": 238,
+  "italian": "tentar non nuoce",
+  "literal": "",
+  "meaning": "there's no harm in trying; it is worth a try"
+ },
+ {
+  "id": 239,
+  "italian": "per meglio dire",
+  "literal": "",
+  "meaning": "to be precise, or rather"
+ },
+ {
+  "id": 240,
+  "italian": "da cosa nasce cosa",
+  "literal": "",
+  "meaning": "one thing leads to another"
+ },
+ {
+  "id": 241,
+  "italian": "signore e signori",
+  "literal": "",
+  "meaning": "ladies and gentlemen"
+ },
+ {
+  "id": 242,
+  "italian": "si vede",
+  "literal": "",
+  "meaning": "Used other than figuratively or idiomatically: see si, vede."
+ },
+ {
+  "id": 243,
+  "italian": "la notte porta consiglio",
+  "literal": "",
+  "meaning": "sleep on it! (it's better to examine things in the cold light of day)"
+ },
+ {
+  "id": 244,
+  "italian": "et similia",
+  "literal": "",
+  "meaning": "and the like, and so on"
+ },
+ {
+  "id": 245,
+  "italian": "vivendo s'impara",
+  "literal": "",
+  "meaning": "you live and learn"
+ },
+ {
+  "id": 246,
+  "italian": "le acque chete rovinano i ponti",
+  "literal": "",
+  "meaning": "still waters run deep"
+ },
+ {
+  "id": 247,
+  "italian": "vivi e lascia vivere",
+  "literal": "",
+  "meaning": "live and let live"
+ },
+ {
+  "id": 248,
+  "italian": "se non hai altri moccoli puoi andare a letto al buio",
+  "literal": "",
+  "meaning": "if one has exhausted his resources, he must give up on his current undertakings and declare defeat"
+ },
+ {
+  "id": 249,
+  "italian": "pronto, partenza, via",
+  "literal": "",
+  "meaning": "ready, set, go"
+ },
+ {
+  "id": 250,
+  "italian": "che ti prende",
+  "literal": "",
+  "meaning": "what's wrong with you; what's with you; what's the matter with you"
+ },
+ {
+  "id": 251,
+  "italian": "quel che è fatto è fatto",
+  "literal": "",
+  "meaning": "what's done is done"
+ },
+ {
+  "id": 252,
+  "italian": "il meglio è nemico del bene",
+  "literal": "",
+  "meaning": "perfect is the enemy of good"
+ },
+ {
+  "id": 253,
+  "italian": "finché avrò fiato",
+  "literal": "",
+  "meaning": "as long as I live; so long as I can breathe"
+ },
+ {
+  "id": 254,
+  "italian": "l'apparenza inganna",
+  "literal": "",
+  "meaning": "appearances are deceptive"
+ },
+ {
+  "id": 255,
+  "italian": "l'unione fa la forza",
+  "literal": "",
+  "meaning": "unity is strength; many hands make light work; united we stand, divided we fall; there is strength in numbers"
+ },
+ {
+  "id": 256,
+  "italian": "ogni riccio un capriccio",
+  "literal": "",
+  "meaning": "women are often fickle and capricious"
+ },
+ {
+  "id": 257,
+  "italian": "piaccia o non piaccia",
+  "literal": "",
+  "meaning": "like it or not"
+ },
+ {
+  "id": 258,
+  "italian": "il gioco non vale la candela",
+  "literal": "",
+  "meaning": "the game is not worth the candle"
+ },
+ {
+  "id": 259,
+  "italian": "chi fa da sé fa per tre",
+  "literal": "",
+  "meaning": "it is most efficient to work by oneself without asking for help from others"
+ },
+ {
+  "id": 260,
+  "italian": "chi troppo vuole nulla stringe",
+  "literal": "",
+  "meaning": "grasp all, lose all"
+ },
+ {
+  "id": 261,
+  "italian": "tanto meglio",
+  "literal": "",
+  "meaning": "so much the better"
+ },
+ {
+  "id": 262,
+  "italian": "come se nulla fosse",
+  "literal": "",
+  "meaning": "as if it were no big deal; as if nothing had happened; just like that; without batting an eyelid"
+ },
+ {
+  "id": 263,
+  "italian": "il gioco è fatto",
+  "literal": "",
+  "meaning": "it is finished, now is too late"
+ },
+ {
+  "id": 264,
+  "italian": "i giochi sono fatti",
+  "literal": "",
+  "meaning": "les jeux sont faits, the die is cast"
+ },
+ {
+  "id": 265,
+  "italian": "chi non semina non raccoglie",
+  "literal": "",
+  "meaning": "you don't get something for nothing (people who do not work hard cannot expect to be successful)"
+ },
+ {
+  "id": 266,
+  "italian": "la fortuna aiuta gli audaci",
+  "literal": "",
+  "meaning": "fortune favors the bold"
+ },
+ {
+  "id": 267,
+  "italian": "a che fine",
+  "literal": "",
+  "meaning": "to what end, for what purpose?"
+ },
+ {
+  "id": 268,
+  "italian": "vita natural durante",
+  "literal": "",
+  "meaning": "lifetime; for life"
+ },
+ {
+  "id": 269,
+  "italian": "chi si scusa si accusa",
+  "literal": "",
+  "meaning": "one who makes excuses is often guilty of the behavior for which he is excusing himself; he who apologizes admits his guilt; a hit dog will holler"
+ },
+ {
+  "id": 270,
+  "italian": "salvo errore",
+  "literal": "",
+  "meaning": "unless there is an unintentional mistake; subject to correction; if I'm not mistaken"
+ },
+ {
+  "id": 271,
+  "italian": "non giudicare un libro dalla copertina",
+  "literal": "",
+  "meaning": "don't judge a book by its cover"
+ },
+ {
+  "id": 272,
+  "italian": "meglio soli che male accompagnati",
+  "literal": "",
+  "meaning": "it is better to be alone than in bad company"
+ },
+ {
+  "id": 273,
+  "italian": "in medio stat virtus",
+  "literal": "",
+  "meaning": "in medio stat virtus"
+ },
+ {
+  "id": 274,
+  "italian": "come se non ci fosse un domani",
+  "literal": "",
+  "meaning": "as if there were no tomorrow"
+ },
+ {
+  "id": 275,
+  "italian": "meglio tirare a campare che tirare le cuoia",
+  "literal": "",
+  "meaning": "it is better to advance one's own interests (even through illicit or questionable means) than to surrender oneself; it is best to look out for oneself before examining moral considerations; one's got to do what one's got to do"
+ },
+ {
+  "id": 276,
+  "italian": "ad ognuno il suo",
+  "literal": "",
+  "meaning": "to each his own"
+ },
+ {
+  "id": 277,
+  "italian": "come le api sul miele",
+  "literal": "",
+  "meaning": "as if by a very strong force of attraction; in the same way that bees are attracted to honey"
+ },
+ {
+  "id": 278,
+  "italian": "non tutte le ciambelle riescono col buco",
+  "literal": "",
+  "meaning": "things do not always end up as planned; failure or disappointment is inevitable from time to time; you can't win them all"
+ },
+ {
+  "id": 279,
+  "italian": "e qui comincian le dolenti note",
+  "literal": "",
+  "meaning": "said when a negative fact or situation presents itself"
+ },
+ {
+  "id": 280,
+  "italian": "il silenzio è d'oro",
+  "literal": "",
+  "meaning": "silence is golden"
+ },
+ {
+  "id": 281,
+  "italian": "sposa bagnata, sposa fortunata",
+  "literal": "",
+  "meaning": "rain on one's wedding day brings good luck"
+ },
+ {
+  "id": 282,
+  "italian": "come butta",
+  "literal": "",
+  "meaning": "what's up?"
+ },
+ {
+  "id": 283,
+  "italian": "a Carnevale ogni scherzo vale",
+  "literal": "",
+  "meaning": "anything goes at Carnival"
+ },
+ {
+  "id": 284,
+  "italian": "sto bene",
+  "literal": "",
+  "meaning": "I'm fine"
+ },
+ {
+  "id": 285,
+  "italian": "siamo alle solite",
+  "literal": "",
+  "meaning": "here we go again"
+ },
+ {
+  "id": 286,
+  "italian": "chi la dura la vince",
+  "literal": "",
+  "meaning": "one who perseveres is likely to find success"
+ },
+ {
+  "id": 287,
+  "italian": "e chi ne ha, più ne metta",
+  "literal": "",
+  "meaning": "and so forth, and a partridge in a pear tree"
+ },
+ {
+  "id": 288,
+  "italian": "est modus in rebus",
+  "literal": "",
+  "meaning": "est modus in rebus"
+ },
+ {
+  "id": 289,
+  "italian": "tutti per uno, uno per tutti",
+  "literal": "",
+  "meaning": "one for all, all for one"
+ },
+ {
+  "id": 290,
+  "italian": "il tempo è galantuomo",
+  "literal": "",
+  "meaning": "time has a fair and just nature; with the passage of time, honesty and integrity will prevail"
+ },
+ {
+  "id": 291,
+  "italian": "missione compiuta",
+  "literal": "",
+  "meaning": "mission accomplished"
+ },
+ {
+  "id": 292,
+  "italian": "i panni sporchi si lavano in famiglia",
+  "literal": "",
+  "meaning": "it is best not to wash one's dirty laundry in public"
+ },
+ {
+  "id": 293,
+  "italian": "altezza è mezza bellezza",
+  "literal": "",
+  "meaning": "height is a physically attractive characteristic"
+ },
+ {
+  "id": 294,
+  "italian": "non c'è rosa senza spine",
+  "literal": "",
+  "meaning": "every rose has its thorn"
+ },
+ {
+  "id": 295,
+  "italian": "la farina del diavolo va tutta in crusca",
+  "literal": "",
+  "meaning": "ill-gotten gains never prosper"
+ },
+ {
+  "id": 296,
+  "italian": "peggio per te",
+  "literal": "",
+  "meaning": "your loss; too bad for you"
+ },
+ {
+  "id": 297,
+  "italian": "rullo di tamburi",
+  "literal": "",
+  "meaning": "drumroll, please"
+ },
+ {
+  "id": 298,
+  "italian": "non c'è fumo senza arrosto",
+  "literal": "",
+  "meaning": "no smoke without fire"
+ },
+ {
+  "id": 299,
+  "italian": "lasciate ogni speranza, voi ch'entrate",
+  "literal": "",
+  "meaning": "abandon hope, all ye who enter here"
+ },
+ {
+  "id": 300,
+  "italian": "squadra che vince non si cambia",
+  "literal": "",
+  "meaning": "don't change a winning team, don't change horses in midstream"
+ }
+]
