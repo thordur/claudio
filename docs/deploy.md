@@ -1,6 +1,6 @@
 # Deploy and connect
 
-One-time setup for the maintainer. Everything here uses free tiers.
+One-time setup for whoever hosts a Claudio: the maintainer's live server, or your own copy if you want to run one. Everything here uses free tiers. To work on the code you don't need any of this: see [Run it locally](../README.md#run-it-locally).
 
 ## 1. Supabase (one project)
 
