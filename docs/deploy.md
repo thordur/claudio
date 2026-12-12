@@ -13,15 +13,19 @@ One-time setup for the maintainer. Everything here uses free tiers.
 1. In GitHub: Actions → **Build word list** → Run workflow. It opens a pull request with `content/*.json`. Review and merge it.
 2. Load it into both databases: put the project's URL and key in `.env`, then `npx tsx scripts/seed.ts`. Run once per project.
 
-## 3. GitHub secrets (for the weekly lesson top-up)
+## 3. Lesson top-up: GitHub and Anthropic (no API key)
 
-Settings → Secrets and variables → Actions → New repository secret:
+The weekly top-up signs in to the Claude API with Workload Identity Federation: GitHub proves which repo and branch is running, and no API key is stored anywhere.
 
-- `ANTHROPIC_API_KEY`
-- `SUPABASE_URL` (prod)
-- `SUPABASE_SERVICE_ROLE_KEY` (prod)
+1. In the Claude Console, open API keys → Workload identity (`platform.claude.com/keys/workload-identity`), click **Connect workload** and pick **GitHub Actions**. Restrict it to this repository and the `main` branch (`repo:<owner>/claudio:*` with `ref` = `refs/heads/main`), audience `https://api.anthropic.com`, scope `workspace:developer`. The wizard creates the service account and the federation rule.
+2. In GitHub: Settings → Secrets and variables → Actions.
+   - **Variables** tab (these are IDs, not secrets): `ANTHROPIC_FEDERATION_RULE_ID` (`fdrl_…`), `ANTHROPIC_ORGANIZATION_ID` (from Console → Settings → Organization), `ANTHROPIC_SERVICE_ACCOUNT_ID` (`svac_…`).
+   - **Secrets** tab: `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` (prod).
+3. Actions → **Lesson top-up** → Run workflow (on `main`) to write the first ~30 lessons. After that it runs every Monday at 03:00 UTC.
 
-Then Actions → **Lesson top-up** → Run workflow, to write the first ~30 lessons. After that it runs every Monday at 03:00 UTC.
+If the run fails with `401 Authentication failed`, the Console's Workload identity → History tab shows why (for example a branch or repo mismatch).
+
+To write lessons from your own computer instead, run `ant auth login` once, then `npx tsx scripts/top-up.ts`.
 
 ## 4. Vercel
 
@@ -29,7 +33,7 @@ Then Actions → **Lesson top-up** → Run workflow, to write the first ~30 less
 2. Environment variables:
    - Production: `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` of **prod**.
    - Preview: the same two of **dev**.
-   - Never add `ANTHROPIC_API_KEY` to Vercel.
+   - Vercel needs no Anthropic credentials: the server never calls the API.
 3. Deploy. The app URL is something like `https://<app>.vercel.app`.
 
 ## 5. Learners

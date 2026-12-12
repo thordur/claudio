@@ -1,10 +1,16 @@
 name: Lesson top-up
 # Every Monday 03:00 UTC (and by hand): write and check lessons so ~30 are ready
 # ahead of the furthest learner. Uses the prod database.
+#
+# No Anthropic API key is stored: the job signs in with Workload Identity Federation
+# (GitHub's OIDC token, exchanged by the Anthropic SDK). Setup: docs/deploy.md §3.
 on:
   schedule:
     - cron: "0 3 * * 1"
   workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
 concurrency:
   group: top-up
   cancel-in-progress: false
@@ -12,6 +18,11 @@ jobs:
   top-up:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_IDENTITY_TOKEN_FILE: /tmp/gha-oidc.jwt
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -19,8 +30,18 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npx tsx scripts/top-up.ts
+      - name: Write lessons
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          fetch_token() {
+            curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+              | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" \
+              && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+          }
+          fetch_token
+          # GitHub's token lasts about 5 minutes; keep a fresh one on disk for the SDK's refreshes.
+          ( while sleep 240; do fetch_token; done ) &
+          npx tsx scripts/top-up.ts
