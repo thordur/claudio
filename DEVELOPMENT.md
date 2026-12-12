@@ -23,7 +23,7 @@ To try it from a phone or in Claude voice mode, push a branch: Vercel builds a p
 
 - `main` is protected. Open a pull request; the maintainer reviews and merges.
 - Never commit secrets. A pre-commit hook (`.githooks/pre-commit`, enabled by `npm install`) refuses Anthropic keys.
-- The Anthropic key lives only in your local `.env` and in the GitHub Actions secret `ANTHROPIC_API_KEY`. Never on Vercel.
+- No Anthropic API key is stored anywhere. Locally, sign in with `ant auth login` (the scripts pick it up). The weekly top-up uses Workload Identity Federation. The live server never calls the API, so Vercel has no Anthropic credentials.
 - Keep the repo free of personal details. Say "the maintainer" or "the learners".
 - Italian content is written in Italian, never translated into Italian.
 - Words in `CONTEXT.md` mean exactly what the glossary says.
